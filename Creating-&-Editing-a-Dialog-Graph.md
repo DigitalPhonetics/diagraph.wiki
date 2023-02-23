@@ -28,7 +28,7 @@ Double-clicking on this field will open a text editor which you can use to forma
 
 The editor has an interface that should be familiar from other word processing programs like Microsoft word. Here you can add bullets, images, or links, as well as changing text size, colour, highlighting, weight, etc.
 
-<img width="851" alt="Bildschirm­foto 2023-02-23 um 18 01 21" src="https://user-images.githubusercontent.com/6544636/220977527-12117c1b-e345-47a9-8749-df2846f596b0.png">
+<img width="700" alt="Bildschirm­foto 2023-02-23 um 18 01 21" src="https://user-images.githubusercontent.com/6544636/220977527-12117c1b-e345-47a9-8749-df2846f596b0.png">
 
 **Note:** To keep your changes, make sure you click on the save button. Clicking the **X** or clicking anywhere outside the editor will close the editor and discard your changes
 
