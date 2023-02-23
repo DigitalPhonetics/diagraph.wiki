@@ -5,9 +5,14 @@ There are five types of nodes which can be used to create dialog trees (an examp
 <img width="1495" alt="Bildschirm­foto 2023-02-23 um 15 00 30" src="https://user-images.githubusercontent.com/6544636/220929156-c59c01df-6c07-46f3-9c95-72415b34e16b.png">
 
 
-#Dialog Nodes 
+# Dialog Nodes 
 
-Dialog nodes are the standard nodes for building a dialog graph.
-Here, you can define a system question and the possible types of user answers to that questions.
-Each answer can then be connected to another node in the dialog graph (See \Fref{fig:pfade}), so that the dialog continues in a different way depending on how the user answers.
-The answers defined here, act as prototype answers for the using understanding module of the dialog system. Whatever actual users input will be compared to each of these prototypes and the most similar prototype to the users input will then be selected.
+<img width="351" alt="Bildschirm­foto 2023-02-23 um 15 06 39" src="https://user-images.githubusercontent.com/6544636/220930634-12b0a3a4-5d55-47cd-876e-3304e432b472.png">
+
+Dialog nodes are the fundamental building blocks of the dialog graph and allow branching dialog flow.
+These nodes allow you to define a system utterance (some type of information or questions that should be given to the user) and a finite set of possible end-user answer prototypes (a list of the different replies a user could give to this node).
+
+Each of the user responses you list can then be matched with a user's actual input at runtime in order to select which one is the best match, and by extension which node in the graph to visit next.
+
+In case the intent-recognition fails, you can add synonyms for a user response by adding another possible answer with different text and connecting it to the same follow-up node.
+
