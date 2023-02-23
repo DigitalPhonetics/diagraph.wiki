@@ -28,8 +28,12 @@ The goal of the mini-map is to help you keep an overview of how the portion of g
 In the lower left part of the work area, are navigation functions. The plus and minus buttons will increase or decrease the zoom level, the button with four angles directly below represents zoom-to-fit, which will zoom so that the entire dialog graph is then visible, and lock symbol toggles whether nodes can be moved. Locking nodes can help prevent accidentally repositioning when panning the view window. 
 
 ## Navigation with the Mouse
+In addition to the navigation buttons, you can zoom in or out by scrolling with you track pad or the scroll wheel of your mouse. Similarly, the graph can be navigated by clicking on the background and dragging the view in any direction. 
+
+Note: if you click on a node and drag, you will only change the node position, unless the nodes have been position-locked.
 
 # Debug Window
+If you click on 
 
 # Search Panel
 
