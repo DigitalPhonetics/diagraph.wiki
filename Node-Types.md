@@ -16,3 +16,11 @@ Each of the user responses you list can then be matched with a user's actual inp
 
 In case the intent-recognition fails, you can add synonyms for a user response by adding another possible answer with different text and connecting it to the same follow-up node.
 
+# Information Nodes
+
+<img width="423" alt="Bildschirm­foto 2023-02-23 um 15 18 44" src="https://user-images.githubusercontent.com/6544636/220933438-c73519f2-e1c2-442b-990c-abfe7aa58e66.png">
+
+Information nodes output information to the end-user without asking for any response. As such, they are directly connected to a single follow-up node.
+They are useful for presenting information, such as hints, when a decision from the end-user is not necessary.
+In this way, they can be used to split up long system answers into shorter, easier to read chunks to avoid overwhelming an end-user.
+For such use-cases you could combine one or more information nodes with a single dialog node or variable, to split up a long text before asking a question.
