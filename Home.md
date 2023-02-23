@@ -16,6 +16,7 @@ Here you can find information about the following topics:
 * [Overview Features](https://github.com/DigitalPhonetics/diagraph/wiki/Overview-Features)
 * [Template Language](https://github.com/DigitalPhonetics/diagraph/wiki/Template-Language)
 * [Keyboard Shortcuts](https://github.com/DigitalPhonetics/diagraph/wiki/Keyboard-Shortcuts)
+  * What keyboard shortcuts are supported
 
 
 <img width="480" alt="Bildschirm­foto 2023-02-23 um 13 29 39" src="https://user-images.githubusercontent.com/6544636/220905958-555efff2-d384-474e-af34-d4f8e9cdc605.png">
