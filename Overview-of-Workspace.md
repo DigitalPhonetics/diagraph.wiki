@@ -30,10 +30,10 @@ In the lower left part of the work area, are navigation functions. The plus and 
 ## Navigation with the Mouse
 In addition to the navigation buttons, you can zoom in or out by scrolling with you track pad or the scroll wheel of your mouse. Similarly, the graph can be navigated by clicking on the background and dragging the view in any direction. 
 
-Note: if you click on a node and drag, you will only change the node position, unless the nodes have been position-locked.
+**Note**: if you click on a node and drag, you will only change the node position, unless the nodes have been position-locked.
 
 # Debug Window
-If you click on 
+If you click on the green play button at the right of the menu bar (or drag out from the right side of the editor window) you will find the debug panel, where you can dynamically test your dialog system. 
 
-# Search Panel
+For more details on the debug panel, [here](https://github.com/DigitalPhonetics/diagraph/wiki/Debugging) 
 
