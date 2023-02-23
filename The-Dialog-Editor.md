@@ -18,6 +18,16 @@ From left to right, the icons represent the following functions:
 10. Open the dialog testing panel
 
 # Work Area
+<img width="690" alt="Bildschirm­foto 2023-02-23 um 13 29 39" src="https://user-images.githubusercontent.com/6544636/220905958-555efff2-d384-474e-af34-d4f8e9cdc605.png">
+
+## Mini-map
+The mini-map can be seen in the lower right corner of the editor.
+The goal of the mini-map is to help you keep an overview of how the portion of graph you are currently working on fits into your whole graph. To this end, the bottom right-hand corner will always show a miniature view of the whole graph. The portion of the graph visible on the screen will be shown in colour while the rest is greyed out. This way, you can quickly tell where in the graph you are looking at at any given time even in very large graphs.
+
+## Zoom-control Buttons
+In the lower left part of the work area, are navigation functions. The plus and minus buttons will increase or decrease the zoom level, the button with four angles directly below represents zoom-to-fit, which will zoom so that the entire dialog graph is then visible, and lock symbol toggles whether nodes can be moved. Locking nodes can help prevent accidentally repositioning when panning the view window. 
+
+## Navigation with the Mouse
 
 # Debug Window
 
