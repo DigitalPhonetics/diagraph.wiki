@@ -1,4 +1,4 @@
-# The Dialog Graph Management Page
+# Dialog Graph Management Page
 
 The dialog graph management page is the default page of the designer tool and the first page you'll see on log-in
 
