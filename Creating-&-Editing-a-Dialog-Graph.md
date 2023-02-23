@@ -22,6 +22,8 @@ Alternatively, you can left-click on any empty part of the screen and choose `Ad
 
 ## Defining a Variable Node
 
+## Defining a Variable Update Node
+
 ## Defining a Logic Node
 
 # Connecting Nodes
