@@ -4,8 +4,8 @@ There are five types of nodes which can be used to create dialog trees (an examp
 
 <img width="1495" alt="Bildschirm­foto 2023-02-23 um 15 00 30" src="https://user-images.githubusercontent.com/6544636/220929156-c59c01df-6c07-46f3-9c95-72415b34e16b.png">
 
-
-# Dialog Nodes 
+# Nodes
+## Dialog Nodes 
 
 <img width="351" alt="Bildschirm­foto 2023-02-23 um 15 06 39" src="https://user-images.githubusercontent.com/6544636/220930634-12b0a3a4-5d55-47cd-876e-3304e432b472.png">
 
@@ -16,7 +16,7 @@ Each of the user responses you list can then be matched with a user's actual inp
 
 In case the intent-recognition fails, you can add synonyms for a user response by adding another possible answer with different text and connecting it to the same follow-up node.
 
-# Information Nodes
+## Information Nodes
 
 <img width="423" alt="Bildschirm­foto 2023-02-23 um 15 18 44" src="https://user-images.githubusercontent.com/6544636/220933438-c73519f2-e1c2-442b-990c-abfe7aa58e66.png">
 
@@ -26,7 +26,7 @@ You can use them to tell the user something, e.g., giving hints or warning, when
 In this way, they can be used to split up long system answers into shorter, easier to read chunks to avoid overwhelming an end-user.
 For such use-cases you could combine one or more information nodes with a single dialog node or variable, to split up a long text before asking a question.
 
-# Variable Nodes
+## Variable Nodes
 
 <img width="354" alt="Bildschirm­foto 2023-02-23 um 15 25 49" src="https://user-images.githubusercontent.com/6544636/220935194-a8b8fad0-008d-47dc-87a5-38429a24211d.png">
 
@@ -41,14 +41,14 @@ Variable nodes, like Information Nodes, can only be connected to a single follow
 
 *Note:* if you use a variable, make sure that it is defined in all branches of the dialog which make use of it. Additionally, if you delete a variable node or update the variable name, make sure to update all logic nodes, variable update nodes, and templates which made use of that variable.
 
-# Variable Update Nodes
+## Variable Update Nodes
 
 <img width="273" alt="Bildschirm­foto 2023-02-23 um 15 29 51" src="https://user-images.githubusercontent.com/6544636/220936217-e9743730-5b8f-460b-9fbd-6d107b8f75cc.png">
 
 Variable update nodes are a way for you to either update the value of existing variables or create hidden variables which can be used to control the dialog flow, e.g., as loop counters or comparisons. 
 They do not provide output to the end-user.
 
-# Logic Nodes
+## Logic Nodes
 
 <img width="296" alt="Bildschirm­foto 2023-02-23 um 15 31 27" src="https://user-images.githubusercontent.com/6544636/220936560-ba33c5e0-8bd9-402c-afda-ab48d04400b5.png">
 
