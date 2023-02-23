@@ -39,7 +39,7 @@ The answer stored inside a variable and can be used either to fill a template (s
 
 Variable nodes, like Information Nodes, can only be connected to a single follow-up node, but the values stored within the variable can be accessed at any point later in the dialog.
 
-*Note:* if you use a variable, make sure that it is defined in all branches of the dialog which make use of it. Additionally, if you delete a variable node or update the variable name, make sure to update all logic nodes, variable update nodes, and templates which made use of that variable.
+**Note:** if you use a variable, make sure that it is defined in all branches of the dialog which make use of it. Additionally, if you delete a variable node or update the variable name, make sure to update all logic nodes, variable update nodes, and templates which made use of that variable.
 
 ## Variable Update Nodes
 
@@ -60,4 +60,4 @@ Given a variable, Logic Nodes allow you to define a series of logical conditions
 Each of the conditions can then be connected to a different follow-up node, personalizing the dialog based on previous end-user input.
 For more complex logic, Logic Nodes can also be connected to each other to define branches that require more than one condition or more than one variable.
 
-*Note:* When creating a logic node, don't forget to specify which variable you plan to base the different branches on. And if that variable is changed or deleted, don't forget to also update the logic node.
+**Note:** When creating a logic node, don't forget to specify which variable you plan to base the different branches on. And if that variable is changed or deleted, don't forget to also update the logic node.
