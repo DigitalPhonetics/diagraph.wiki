@@ -14,9 +14,11 @@ Alternatively, you can left-click on any empty part of the screen and choose `Ad
 
 # Editing a Node
 
-## Adding System Text
+## Adding System Output
 
-## Adding Answers
+<img width="807" alt="Bildschirm­foto 2023-02-23 um 17 42 12" src="https://user-images.githubusercontent.com/6544636/220973368-796fea82-0e2e-4c9a-ac38-a4d1b7d96c30.png">
+
+## Adding User Responses
 
 ### Reordering Answers
 
