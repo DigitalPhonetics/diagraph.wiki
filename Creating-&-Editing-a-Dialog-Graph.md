@@ -30,6 +30,7 @@ The editor has an interface that should be familiar from other word processing p
 
 <img width="700" alt="Bildschirm­foto 2023-02-23 um 18 01 21" src="https://user-images.githubusercontent.com/6544636/220977527-12117c1b-e345-47a9-8749-df2846f596b0.png">
 
+<br/>
 **Note:** To keep your changes, make sure you click on the save button. Clicking the **X** or clicking anywhere outside the editor will close the editor and discard your changes
 
 ## Adding User Responses
