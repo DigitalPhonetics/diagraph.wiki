@@ -7,4 +7,4 @@ The dialog editor supports the following keyboard shortcuts:
 * `Shift + Click + Drag`: Select multiple items (nodes, answers, and/or edges) at once
 
 
-*Note:* These shortcuts have been tested extensively on Mac but were also programmed to work on Windows.
+**Note:** These shortcuts have been tested extensively on Mac but were also programmed to work on Windows.
