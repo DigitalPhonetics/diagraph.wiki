@@ -30,10 +30,22 @@ The editor has an interface that should be familiar from other word processing p
 
 <img width="700" alt="Bildschirm­foto 2023-02-23 um 18 01 21" src="https://user-images.githubusercontent.com/6544636/220977527-12117c1b-e345-47a9-8749-df2846f596b0.png">
 
-<br/>
+
 **Note:** To keep your changes, make sure you click on the save button. Clicking the **X** or clicking anywhere outside the editor will close the editor and discard your changes
 
 ## Adding User Responses
+In order to add a new possible user response, you will have to change a node to edit mode. To do this, click on the pencil icon at the top right of the node (this will turn green if you hover over it)
+
+<img width="351" alt="Bildschirm­foto 2023-02-23 um 18 11 57" src="https://user-images.githubusercontent.com/6544636/220980131-2d4c892a-f7bb-4238-b455-153d640186a3.png">
+
+Once you enter edit mode, you will see the option to add new user responses
+
+<img width="351" alt="Bildschirm­foto 2023-02-23 um 18 12 25" src="https://user-images.githubusercontent.com/6544636/220980247-07acbb47-3ab6-46f7-b740-f6741f2fdd45.png">
+
+
+
+
+## Editing User Responses
 
 ### Reordering Answers
 
