@@ -14,8 +14,8 @@ From left to right, the icons represent the following functions:
 6. Undo an action
 7. Redo an action
 8. Autolayout (automatically formats nodes)
-9. Open the search menu
-10. Open the dialog testing panel
+9. Open the [search menu](https://github.com/DigitalPhonetics/diagraph/wiki/Overview-Features)
+10. Open the [dialog testing panel](https://github.com/DigitalPhonetics/diagraph/wiki/Debugging)
 
 # Work Area
 <img width="690" alt="Bildschirm­foto 2023-02-23 um 13 29 39" src="https://user-images.githubusercontent.com/6544636/220905958-555efff2-d384-474e-af34-d4f8e9cdc605.png">
