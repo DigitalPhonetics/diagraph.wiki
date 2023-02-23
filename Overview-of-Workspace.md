@@ -33,7 +33,12 @@ In addition to the navigation buttons, you can zoom in or out by scrolling with 
 **Note**: if you click on a node and drag, you will only change the node position, unless the nodes have been position-locked.
 
 # Debug Window
+
+Below is a view of the editor workspace with the debug panel opened:
+
+<img width="1200" alt="Bildschirm­foto 2023-02-23 um 14 51 27" src="https://user-images.githubusercontent.com/6544636/220926733-cc9b0a80-9a0a-43ca-aeda-dede5352054d.png">
+
+
 If you click on the green play button at the right of the menu bar (or drag out from the right side of the editor window) you will find the debug panel, where you can dynamically test your dialog system. 
 
 For more details on the debug panel, [here](https://github.com/DigitalPhonetics/diagraph/wiki/Debugging) 
-
