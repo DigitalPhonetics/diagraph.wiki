@@ -62,6 +62,11 @@ Since these possible answers are not displayed, you don't need to worry about fo
 
 ### Reordering Answers
 
+While in edit mode, you can also change the order answers are displayed by clicking on the up or down arrow(s) next to an answer.
+ 
+<img width="346" alt="Bildschirm­foto 2023-02-23 um 18 27 00" src="https://user-images.githubusercontent.com/6544636/220983759-cea4c05f-ba64-4ebc-b07e-d5accf85479b.png">
+
+
 ## Defining a Variable Node
 
 ## Defining a Variable Update Node
