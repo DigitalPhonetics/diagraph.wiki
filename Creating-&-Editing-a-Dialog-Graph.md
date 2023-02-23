@@ -42,10 +42,23 @@ Once you enter edit mode, you will see the option to add new user responses
 
 <img width="351" alt="Bildschirm­foto 2023-02-23 um 18 12 25" src="https://user-images.githubusercontent.com/6544636/220980247-07acbb47-3ab6-46f7-b740-f6741f2fdd45.png">
 
+If you click on the blue button, a new user response will be created with the default text "Add a new user response..."
 
-
+<img width="373" alt="Bildschirm­foto 2023-02-23 um 18 22 06" src="https://user-images.githubusercontent.com/6544636/220982506-67c29974-13a4-46ac-9708-5cb55901cac8.png">
 
 ## Editing User Responses
+
+If you are in edit mode, user responses can be edited in much the same way as the system text. Double click on the user answer you wish to edit.
+
+<img width="368" alt="Bildschirm­foto 2023-02-23 um 18 23 10" src="https://user-images.githubusercontent.com/6544636/220982746-163b8503-2c64-4402-b4bb-37cbcbe3f427.png">
+
+This will open up a text field where you can define an example of what text the user could write
+
+<img width="634" alt="Bildschirm­foto 2023-02-23 um 18 24 10" src="https://user-images.githubusercontent.com/6544636/220982986-c79eb4ff-bd1f-409b-9dd3-a1b1e5208160.png">
+
+Since these possible answers are not displayed, you don't need to worry about formatting them.
+
+**Note:** User responses can only be edited when a node is in edit mode. Otherwise, clicking on a user response will cause the view to jump to the connected node. This can help if you aren't sure which node is the follow-up node.
 
 ### Reordering Answers
 
