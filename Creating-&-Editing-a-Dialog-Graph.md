@@ -72,6 +72,21 @@ As follow up nodes are connected with the answer and no their position, they wil
 
 ## Defining a Variable Node
 
+Like dialog nodes and information nodes, variable nodes are used to output some type of text to the user (in this case a question) and the first thing you generally will do is [define what exactly the system should say](https://github.com/DigitalPhonetics/diagraph/wiki/Creating-&-Editing-a-Dialog-Graph#adding-system-output).
+
+Once you have done this, you will need to define what type of input you are expecting from the user and the name that should be used to save the user input for later. To do this you can click on the text in the purple box in the middle of the node. By default this will say "VAR_NAME" but once you have named your variable, it will display the name you have chosen.
+
+<img width="413" alt="Bildschirm­foto 2023-02-24 um 11 49 52" src="https://user-images.githubusercontent.com/6544636/221160862-621f9389-98b0-477c-84db-041880865c0d.png">
+
+When you open the variable editor window, you will be asked to first enter a name for your variable. This name must be all caps and not contain any spaces. The editor will not allow you to enter a name which does not comply. If you would like to use multiple words, you can consider replacing a space with a dash or underscore.
+
+**Note:** When referencing variables later (in logic nodes, variable update nodes, or with the template syntax) you will need to write them the exact same why you entered them into the variable node you used to create them (all caps; no spaces) or they will be processed as normal text.
+
+Then you will be asked to specify what type of response you expect from the user: text, number, or yes/no. This will be used by the dialog policy to make sure the user provides the right type of answer, e.g., not saying "blue" when asked what height they are. This will also be used by logic nodes and variable update nodes to make sure that only reasonable comparisons/mathematical operations are offered, e.g., not suggesting you divide "blue" by 2 or check to see if "yes" is greater than 5. 
+
+<img width="612" alt="Bildschirm­foto 2023-02-24 um 11 54 34" src="https://user-images.githubusercontent.com/6544636/221161606-ca76d4cd-2d8c-4feb-b81d-7e14a5829d4f.png">
+
+
 ## Defining a Variable Update Node
 
 ## Defining a Logic Node
