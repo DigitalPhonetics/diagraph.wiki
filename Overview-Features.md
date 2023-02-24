@@ -62,9 +62,15 @@ If you no longer wish to include a tag in the graph, you can also delete it from
 
 ## Table Upload
 
-If you have a use case where you 
+To help reduce the number of nodes needed to provide answers to similar questions, you can also upload a table where all of the possible user inputs are given in one column and the corresponding output is given in a second. To do this, open the search panel and navigate to the "Tables" tab. Here you can upload a table in .csv format.
 
 <img width="392" alt="Bildschirm­foto 2023-02-24 um 14 07 48" src="https://user-images.githubusercontent.com/6544636/221186304-7fed6da3-416f-4d45-88e8-993b0a62d83d.png">
 
+TODO
 
 ## Link View
+
+As links often need to be updated more than other forms of data, you can also view all links that you have in the "Links" tab of the search panel. Here links are listed in alphabetical order based on what you entered as the link title. Similar to the search tab, clicking on an entry will take you to the node in the graph containing that link.
+
+<img width="1000" alt="Bildschirm­foto 2023-02-24 um 14 18 54" src="https://user-images.githubusercontent.com/6544636/221188385-6481d45a-83c9-4aad-a65f-e9f9b0b2fd60.png">
+
