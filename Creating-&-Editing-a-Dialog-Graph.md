@@ -66,6 +66,9 @@ While in edit mode, you can also change the order answers are displayed by click
  
 <img width="346" alt="Bildschirm­foto 2023-02-23 um 18 27 00" src="https://user-images.githubusercontent.com/6544636/220983759-cea4c05f-ba64-4ebc-b07e-d5accf85479b.png">
 
+As follow up nodes are connected with the answer and no their position, they will also shift when the answers are moved. This can be useful if you want to reduce the number of overlapping connections.
+
+**Note:** You can only rearrange the answers while in edit mode, and can only move them place up or down at a time.
 
 ## Defining a Variable Node
 
