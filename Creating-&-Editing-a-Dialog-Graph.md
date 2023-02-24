@@ -80,7 +80,7 @@ Once you have done this, you will need to define what type of input you are expe
 
 When you open the variable editor window, you will be asked to first enter a name for your variable. This name must be all caps and not contain any spaces. The editor will not allow you to enter a name which does not comply. If you would like to use multiple words, you can consider replacing a space with a dash or underscore.
 
-**Note:** When referencing variables later (in logic nodes, variable update nodes, or with the template syntax) you will need to write them the exact same why you entered them into the variable node you used to create them (all caps; no spaces) or they will be processed as normal text.
+**Note:** *When referencing variables later (in logic nodes, variable update nodes, or with the template syntax) you will need to write them the exact same why you entered them into the variable node you used to create them (all caps; no spaces) or they will be processed as normal text.*
 
 Then you will be asked to specify what type of response you expect from the user: text, number, or yes/no. This will be used by the dialog policy to make sure the user provides the right type of answer, e.g., not saying "blue" when asked what height they are. This will also be used by logic nodes and variable update nodes to make sure that only reasonable comparisons/mathematical operations are offered, e.g., not suggesting you divide "blue" by 2 or check to see if "yes" is greater than 5. 
 
@@ -115,11 +115,17 @@ Finally, you can define the right side of the expression to be another value or 
 
 ### Updating a Variable's Value
 
+To update a variable's value, you first need to select which variable you want to change. All variables that the editor finds will be displayed, to choose from.
+
 <img width="618" alt="Bildschirm­foto 2023-02-24 um 12 06 43" src="https://user-images.githubusercontent.com/6544636/221164168-b9331c02-fc09-4b32-a5a4-4fe6abdf9c8d.png">
+
+Once you've chose the variable, you then need to choose what the new value it should have will be. Like for defining a new variable, if you only add something to the left side, this means you are changing the value to either another the value of another existing variable, or to a new number or yes/no value.
 
 <img width="613" alt="Bildschirm­foto 2023-02-24 um 12 08 33" src="https://user-images.githubusercontent.com/6544636/221164498-7a1a24a8-e1f3-4181-884c-d7a131f5197f.png">
 
-<img width="619" alt="Bildschirm­foto 2023-02-24 um 12 09 09" src="https://user-images.githubusercontent.com/6544636/221164614-08b1c522-cffc-48aa-a3d4-28cfa5a3a2ec.png">
+However, you can also add an operator and an argument to the right side if you want to set the new value of the variable to be the result of an expression, e.g, if you want to say that your variable should be increased by 5 you could create something like the node shown below: 
+
+<img width="612" alt="Bildschirm­foto 2023-02-24 um 12 28 04" src="https://user-images.githubusercontent.com/6544636/221168215-b9ef8a7f-cc72-4183-a612-79dc0f4b535e.png">
 
 
 ## Defining a Logic Node
