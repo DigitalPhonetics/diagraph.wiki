@@ -72,5 +72,5 @@ TODO
 
 As links often need to be updated more than other forms of data, you can also view all links that you have in the "Links" tab of the search panel. Here links are listed in alphabetical order based on what you entered as the link title. Similar to the search tab, clicking on an entry will take you to the node in the graph containing that link.
 
-<img width="1000" alt="Bildschirm­foto 2023-02-24 um 14 18 54" src="https://user-images.githubusercontent.com/6544636/221188385-6481d45a-83c9-4aad-a65f-e9f9b0b2fd60.png">
+<img width="1000" alt="Bildschirm­foto 2023-02-24 um 14 19 59" src="https://user-images.githubusercontent.com/6544636/221188612-69878a5e-097c-4b81-9fa7-ad29928cdd6b.png">
 
