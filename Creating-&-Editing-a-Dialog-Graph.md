@@ -143,9 +143,12 @@ This will open a pop-up window where you can choose from a list of nodes found i
 
 Don't forget to click save before closing.
 
-Once you have added the variable, you can then start to define under which conditions you want to branch your dialog. To do this, click on the edit symbol at the top right of the logic node. Then click on the blue button to add a new condition.
+Once you have added the variable, you can then start to define under which conditions you want to branch your dialog. To do this, click on the edit symbol at the top right of the logic node. 
 
 <img width="177" alt="Bildschirm­foto 2023-02-24 um 12 36 17" src="https://user-images.githubusercontent.com/6544636/221169713-db3b9eca-d848-4541-8262-48a4f37238c6.png">
+
+Then click on the blue button to add a new condition.
+
 <img width="177" alt="Bildschirm­foto 2023-02-24 um 12 36 34" src="https://user-images.githubusercontent.com/6544636/221169775-c7f4f381-9e84-4c13-af82-7502cfdacb79.png">
 <img width="262" alt="Bildschirm­foto 2023-02-24 um 12 36 55" src="https://user-images.githubusercontent.com/6544636/221169824-3ce90507-b415-461f-a09c-f4ed3de3c2a9.png">
 
@@ -166,4 +169,25 @@ Don't forget to click save before closing the condition editor.
 
 # Connecting Nodes
 
+Connecting nodes is as simple as clicking on the connection port on the right side of a node and dragging it to the connection port on the left side of the node you want to connect it to. 
+
+<img width="823" alt="Bildschirm­foto 2023-02-24 um 12 56 53" src="https://user-images.githubusercontent.com/6544636/221173495-b0b85065-2174-43d1-b1a0-434dbb3c0d22.png">
+<img width="853" alt="Bildschirm­foto 2023-02-24 um 12 51 46" src="https://user-images.githubusercontent.com/6544636/221172530-5c75c089-c747-455e-9d1f-9ac006046b5f.png">
+
+**Note:** *While you can connect backward (from a node on the right of a view field  to a node farther left), you must always connect from the right port (exit side of the node) to the left port (entrance side of a node). It is not possible to connect anything to the right side of a node. It is only possible to connect from that side* 
+
 # Deleting
+
+If you accidentally create a node, answer/condition, or connection that you don't want, you can either user the undo button to reverse an action or use delete mode to remove the unwanted entity.
+
+To enter delete mode, click on the trashcan icon in the menu bar. 
+
+<img width="449" alt="Bildschirm­foto 2023-02-24 um 12 58 41" src="https://user-images.githubusercontent.com/6544636/221173790-1bf3f9c8-9dd4-496a-8f84-fedffeaf321b.png">
+
+When delete mode is activated, the trashcan will turn red and anything you click on (nodes, edges, or answers/conditions) will be deleted.
+
+<img width="452" alt="Bildschirm­foto 2023-02-24 um 13 00 55" src="https://user-images.githubusercontent.com/6544636/221174171-4fc9829b-af25-49f8-ba4e-a1a85738a775.png">
+
+Once you have deleted something, delete mode will automatically be disabled.
+
+To delete multiple entities at once see the [keyboard shortcuts page](Then click on the blue button to add a new condition.)
