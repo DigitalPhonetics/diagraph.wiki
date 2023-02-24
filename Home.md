@@ -26,6 +26,7 @@ Here you can find information about the following topics:
   * Tables
   * Links
 * [Template Language](https://github.com/DigitalPhonetics/diagraph/wiki/Template-Language)
+  * Intro to template language 
 * [Keyboard Shortcuts](https://github.com/DigitalPhonetics/diagraph/wiki/Keyboard-Shortcuts)
   * What keyboard shortcuts are supported
 
