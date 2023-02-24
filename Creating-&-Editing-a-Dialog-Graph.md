@@ -127,8 +127,43 @@ However, you can also add an operator and an argument to the right side if you w
 
 <img width="612" alt="Bildschirm­foto 2023-02-24 um 12 28 04" src="https://user-images.githubusercontent.com/6544636/221168215-b9ef8a7f-cc72-4183-a612-79dc0f4b535e.png">
 
+Don't forget to click save before closing
+
 
 ## Defining a Logic Node
+
+To start editing a logic node, you first need to choose the variable on whose value you plan to branch your dialog. To specify the variable, you can double click on the orange outlined box at the top of the node.
+
+<img width="146" alt="Bildschirm­foto 2023-02-24 um 12 29 30" src="https://user-images.githubusercontent.com/6544636/221168585-c36b75e2-7193-4bba-befd-5cfab96adb37.png">
+<img width="146" alt="Bildschirm­foto 2023-02-24 um 12 32 41" src="https://user-images.githubusercontent.com/6544636/221169106-6a51eafe-8645-4225-a5f7-144cb7076482.png">
+
+This will open a pop-up window where you can choose from a list of nodes found in the editor.
+
+<img width="619" alt="Bildschirm­foto 2023-02-24 um 12 33 29" src="https://user-images.githubusercontent.com/6544636/221169234-b2451317-4f2f-4fa6-877c-38cee43e6139.png">
+
+Don't forget to click save before closing.
+
+Once you have added the variable, you can then start to define under which conditions you want to branch your dialog. To do this, click on the edit symbol at the top right of the logic node. Then click on the blue button to add a new condition.
+
+<img width="177" alt="Bildschirm­foto 2023-02-24 um 12 36 17" src="https://user-images.githubusercontent.com/6544636/221169713-db3b9eca-d848-4541-8262-48a4f37238c6.png">
+<img width="177" alt="Bildschirm­foto 2023-02-24 um 12 36 34" src="https://user-images.githubusercontent.com/6544636/221169775-c7f4f381-9e84-4c13-af82-7502cfdacb79.png">
+<img width="262" alt="Bildschirm­foto 2023-02-24 um 12 36 55" src="https://user-images.githubusercontent.com/6544636/221169824-3ce90507-b415-461f-a09c-f4ed3de3c2a9.png">
+
+If your variable contains a yes/no answer, the node will be auto-populated with the conditions "True" and "Else"
+
+<img width="160" alt="Bildschirm­foto 2023-02-24 um 12 40 43" src="https://user-images.githubusercontent.com/6544636/221170606-e4d6b302-b01e-45f0-aeae-eaee8b149c6f.png">
+
+Otherwise, once you've created a condition, you can edit it by double-clicking on it as long as you are still in edit mode. This will open up the condition editor window where you can define under which circumstances a branch in the dialog should be chosen.
+
+<img width="613" alt="Bildschirm­foto 2023-02-24 um 12 41 16" src="https://user-images.githubusercontent.com/6544636/221170694-63a0ca92-d41f-4d6f-ac5d-7d3fbead01b4.png">
+
+Depending on the type of variable you chose, different conditions will be available
+
+<img width="617" alt="Bildschirm­foto 2023-02-24 um 12 41 45" src="https://user-images.githubusercontent.com/6544636/221170788-1963162f-209e-45fc-925e-1a9d05cb499f.png">
+<img width="610" alt="Bildschirm­foto 2023-02-24 um 12 46 45" src="https://user-images.githubusercontent.com/6544636/221171694-1b856587-9711-47ae-b3c2-5a1017c0cf71.png">
+
+Don't forget to click save before closing the condition editor.
+
 # Connecting Nodes
 
 # Deleting
