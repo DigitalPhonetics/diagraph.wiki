@@ -89,8 +89,32 @@ Then you will be asked to specify what type of response you expect from the user
 
 ## Defining a Variable Update Node
 
-## Defining a Logic Node
+To edit a variable update node, double click on the text box in the middle of the node. 
 
+<img width="131" alt="Bildschirm­foto 2023-02-24 um 12 02 30" src="https://user-images.githubusercontent.com/6544636/221163297-41cae063-9eef-4b06-90d6-09042fd39637.png">
+
+This will open up the variable update node edit window where you can choose between creating a new hidden node or updating an existing node's value
+
+### Creating a New Variable
+
+<img width="615" alt="Bildschirm­foto 2023-02-24 um 12 04 07" src="https://user-images.githubusercontent.com/6544636/221163621-265accbf-8c49-47d3-b5fb-c6e7d1f073d8.png">
+
+<img width="611" alt="Bildschirm­foto 2023-02-24 um 12 05 18" src="https://user-images.githubusercontent.com/6544636/221163882-c9d13e1d-a0b3-490c-aad2-3aa1aee4326b.png">
+
+<img width="617" alt="Bildschirm­foto 2023-02-24 um 12 05 46" src="https://user-images.githubusercontent.com/6544636/221163957-c9644141-b66b-4b6a-8aa9-4208608c9b7c.png">
+
+<img width="614" alt="Bildschirm­foto 2023-02-24 um 12 06 21" src="https://user-images.githubusercontent.com/6544636/221164077-b99425aa-248e-45ce-b503-c612c896de26.png">
+
+### Updating a Variable's Value
+
+<img width="618" alt="Bildschirm­foto 2023-02-24 um 12 06 43" src="https://user-images.githubusercontent.com/6544636/221164168-b9331c02-fc09-4b32-a5a4-4fe6abdf9c8d.png">
+
+<img width="613" alt="Bildschirm­foto 2023-02-24 um 12 08 33" src="https://user-images.githubusercontent.com/6544636/221164498-7a1a24a8-e1f3-4181-884c-d7a131f5197f.png">
+
+<img width="619" alt="Bildschirm­foto 2023-02-24 um 12 09 09" src="https://user-images.githubusercontent.com/6544636/221164614-08b1c522-cffc-48aa-a3d4-28cfa5a3a2ec.png">
+
+
+## Defining a Logic Node
 # Connecting Nodes
 
 # Deleting
