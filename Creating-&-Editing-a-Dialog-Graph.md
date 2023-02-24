@@ -190,4 +190,4 @@ When delete mode is activated, the trashcan will turn red and anything you click
 
 Once you have deleted something, delete mode will automatically be disabled.
 
-To delete multiple entities at once see the [keyboard shortcuts page](Then click on the blue button to add a new condition.)
+To delete multiple entities at once see the [keyboard shortcuts page](https://github.com/DigitalPhonetics/diagraph/wiki/Keyboard-Shortcuts)
