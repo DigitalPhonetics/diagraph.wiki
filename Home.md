@@ -13,6 +13,8 @@ Here you can find information about the following topics:
   * What types of nodes exist and what each of them does
 * [Creating & Editing a Dialog Graph](https://github.com/DigitalPhonetics/diagraph/wiki/Creating-&-Editing-a-Dialog-Graph)
 * [Debugging](https://github.com/DigitalPhonetics/diagraph/wiki/Debugging)
+  * How to open the debug panel
+  * Intro to the debug chat and the variable tracker
 * [Overview Features](https://github.com/DigitalPhonetics/diagraph/wiki/Overview-Features)
 * [Template Language](https://github.com/DigitalPhonetics/diagraph/wiki/Template-Language)
 * [Keyboard Shortcuts](https://github.com/DigitalPhonetics/diagraph/wiki/Keyboard-Shortcuts)
