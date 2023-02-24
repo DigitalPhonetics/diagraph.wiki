@@ -97,11 +97,19 @@ This will open up the variable update node edit window where you can choose betw
 
 ### Creating a New Variable
 
+If you choose to create a new variable, you will first be prompted to choose a name for it. Although the value of the variable won't be based on user feedback, the same rules apply for naming a hidden variable as for any other type of variable. Once you've chosen a name, you will then need to define the type of data you plan to save in the variable. Hidden variables can only contain numbers or yes/no values.
+
 <img width="615" alt="Bildschirm­foto 2023-02-24 um 12 04 07" src="https://user-images.githubusercontent.com/6544636/221163621-265accbf-8c49-47d3-b5fb-c6e7d1f073d8.png">
+
+With the basic information defined, you are now ready to choose what value your variable can store. You can define it with a value, e..g, yes/no, a number, or the value of another existing variable. Do this by entering the value or variable name in the left field at the bottom of the node.
 
 <img width="611" alt="Bildschirm­foto 2023-02-24 um 12 05 18" src="https://user-images.githubusercontent.com/6544636/221163882-c9d13e1d-a0b3-490c-aad2-3aa1aee4326b.png">
 
+However, you can also use a hidden variable to store the result of an expression. To do this, first choose the left half of the expression by adding a value or variable, then choose what operator you want. In the example below we said this is a number variable so we have math operations available.
+
 <img width="617" alt="Bildschirm­foto 2023-02-24 um 12 05 46" src="https://user-images.githubusercontent.com/6544636/221163957-c9644141-b66b-4b6a-8aa9-4208608c9b7c.png">
+
+Finally, you can define the right side of the expression to be another value or variable. The dialog system will then evaluate your expression and store the answer in under the variable name you defined.
 
 <img width="614" alt="Bildschirm­foto 2023-02-24 um 12 06 21" src="https://user-images.githubusercontent.com/6544636/221164077-b99425aa-248e-45ce-b503-c612c896de26.png">
 
