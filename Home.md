@@ -2,7 +2,7 @@
 # Welcome to the DIAGRAPH User Manual
 
 Here you can find information about the following topics:
-* [Managing Graphs](https://github.com/DigitalPhonetics/diagraph/wiki/Managing-Dialog-Graphs)
+* [Managing Graphs](https://github.com/DigitalPhonetics/diagraph/wiki/Managing-and-Distributing-Dialog-Graphs)
   * How to create new graphs or rename, edit, or delete existing dialog systems
   * Where to find the sharable link to distribute or embed one of your dialog systems
 * [Workspace Overview](https://github.com/DigitalPhonetics/diagraph/wiki/Workspace-Overview)
