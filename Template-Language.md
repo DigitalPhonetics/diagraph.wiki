@@ -16,7 +16,8 @@ It is important to leave a space between the braces and the input
 It is important to refer to variables with the same capitalisation they were defined with.
 
 The template syntax also supports returning information from tables.
-* `{{ TABLE_NAME.COLUMN_NAME(VAR) }}` -> returns the value of `COLUMN_NAME` from the table `TABLE_NAME` at the row where the column `VAR` has has the value stored in `VAR`
+* `{{ TABLE_NAME.COLUMN_NAME(VAR) }}` -> returns the value of an entry from the column `COLUMN_NAME` from the table `TABLE_NAME` at the row where the column `VAR` has has the value stored in `VAR`.
+  * For example, if you have a table called "hotel_costs", with a column "country" and a column "cost" the following expression: `{{ hotel_costs.cost(country) }}` would return the cost associated with a given country.
 * `{{ TABLE_NAME.COLUMN_NAME(VAR1, VAR2) }}` -> returns the value of `COLUMN_NAME` from the table `TABLE_NAME` at the row where the column `VAR1` has has the value stored in `VAR1` and the column `VAR2` has the value stored in `VAR2`
   * `{{ DAILY_COSTS.PER_DIAM(COUNTRY, CITY) }}` -> Returns the Per diam from the table daily costs, for the country and city specified by the user
 
