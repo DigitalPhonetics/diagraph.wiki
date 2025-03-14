@@ -46,3 +46,24 @@ Wenn Sie auf die blaue Schaltfläche klicken, wird eine neue Benutzerantwort mit
 
 <img width="373" alt="Bildschirm­foto 2023-02-23 um 18 22 06" src="https://user-images.githubusercontent.com/6544636/220982506-67c29974-13a4-46ac-9708-5cb55901cac8.png">
 
+
+## Bearbeiten von Benutzerantworten
+
+Wenn Sie sich im Bearbeitungsmodus befinden, können Benutzerantworten auf die gleiche Weise wie der Systemtext bearbeitet werden. Doppelklicken Sie auf die Benutzerantwort, die Sie bearbeiten möchten.
+
+<img width="368" alt="Bildschirm­foto 2023-02-23 um 18 23 10" src="https://user-images.githubusercontent.com/6544636/220982746-163b8503-2c64-4402-b4bb-37cbcbe3f427.png">
+
+Dadurch wird ein Textfeld geöffnet, in dem Sie ein Beispiel für eine mögliche Benutzerantwort eingeben können.
+
+<img width="634" alt="Bildschirm­foto 2023-02-23 um 18 24 10" src="https://user-images.githubusercontent.com/6544636/220982986-c79eb4ff-bd1f-409b-9dd3-a1b1e5208160.png">
+Da diese möglichen Antworten nicht angezeigt werden, müssen Sie sich keine Gedanken über deren Formatierung machen.
+
+**Hinweis:** Benutzerantworten können nur bearbeitet werden, wenn sich ein Knoten im Bearbeitungsmodus befindet. Andernfalls führt ein Klick auf eine Benutzerantwort dazu, dass die Ansicht zum verbundenen Knoten springt. Dies kann hilfreich sein, wenn Sie sich nicht sicher sind, welcher Knoten der Folgeknoten ist.
+
+### Antworten neu anordnen
+Während des Bearbeitungsmodus können Sie auch die Reihenfolge der Antworten ändern, indem Sie auf die Pfeile nach oben oder unten neben einer Antwort klicken.
+
+<img width="346" alt="Bildschirm­foto 2023-02-23 um 18 27 00" src="https://user-images.githubusercontent.com/6544636/220983759-cea4c05f-ba64-4ebc-b07e-d5accf85479b.png">
+Da die Folgeknoten mit der Antwort und nicht mit deren Position verbunden sind, werden sie ebenfalls verschoben, wenn die Antworten neu angeordnet werden. Dies kann nützlich sein, um die Anzahl sich überschneidender Verbindungen zu reduzieren.
+
+**Hinweis:** Sie können die Antworten nur im Bearbeitungsmodus neu anordnen und jeweils nur um eine Position nach oben oder unten verschieben.
