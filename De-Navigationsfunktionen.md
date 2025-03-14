@@ -1,6 +1,6 @@
 # Suchpanel
 
-Zusätzlich zur Mini-Karte gibt es mehrere weitere Funktionen, die helfen, den Überblick über den Graphen zu behalten und das Verwalten/Aktualisieren großer Graphen zu erleichtern. Die meisten dieser Funktionen befinden sich im Suchpanel.
+Zusätzlich zur Mini-Map gibt es mehrere weitere Funktionen, die helfen, den Überblick über den Graphen zu behalten und das Verwalten/Aktualisieren großer Graphen zu erleichtern. Die meisten dieser Funktionen befinden sich im Suchpanel.
 
 Um es zu öffnen, kannst du auf das Lupensymbol in der Menüleiste klicken.
 
