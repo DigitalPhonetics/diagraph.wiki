@@ -47,7 +47,7 @@ Wenn Sie auf die blaue Schaltfläche klicken, wird eine neue Benutzerantwort mit
 <img width="373" alt="Bildschirm­foto 2023-02-23 um 18 22 06" src="https://user-images.githubusercontent.com/6544636/220982506-67c29974-13a4-46ac-9708-5cb55901cac8.png">
 
 
-## Bearbeitung von Benutzerantworten
+## Benutzerantworten bearbeiten
 
 Wenn Sie sich im Bearbeitungsmodus befinden, können Benutzerantworten auf die gleiche Weise wie der Systemtext bearbeitet werden. Doppelklicken Sie auf die Benutzerantwort, die Sie bearbeiten möchten.
 
@@ -70,7 +70,7 @@ Da die Folgeknoten mit der Antwort und nicht mit deren Position verbunden sind, 
 
 **Hinweis:** Sie können die Antworten nur im Bearbeitungsmodus neu anordnen und jeweils nur um eine Position nach oben oder unten verschieben.
 
-## Erstellung eines Variablenknotens
+## Variablenknoten erstellen
 
 Wie Dialog- und Informationsknoten werden Variablenknoten verwendet, um dem Benutzer eine Art von Text auszugeben (in diesem Fall eine Frage). Der erste Schritt besteht darin, [zu definieren, was das System genau sagen soll](https://github.com/DigitalPhonetics/diagraph/wiki/Creating-&-Editing-a-Dialog-Graph#adding-system-output).
 
@@ -86,7 +86,7 @@ Anschließend müssen Sie angeben, welche Art von Antwort Sie vom Benutzer erwar
 
 <img width="612" alt="Bildschirm­foto 2023-02-24 um 11 54 34" src="https://user-images.githubusercontent.com/6544636/221161606-ca76d4cd-2d8c-4feb-b81d-7e14a5829d4f.png">
 
-## Erstellung eines Variablenaktualisierungsknotens
+## Variablenaktualisierungsknoten erstellen
 
 Um einen Variablenaktualisierungsknoten zu bearbeiten, doppelklicken Sie auf das Textfeld in der Mitte des Knotens.
 
@@ -94,7 +94,7 @@ Um einen Variablenaktualisierungsknoten zu bearbeiten, doppelklicken Sie auf das
 
 Dadurch wird das Bearbeitungsfenster des Variablenaktualisierungsknotens geöffnet, in dem Sie zwischen der Erstellung einer neuen versteckten Variablen oder der Aktualisierung einer bestehenden Variable wählen können.
 
-### Erstellung einer neuen Variablen
+### Neue Variablen erstellen
 Wenn Sie sich für die Erstellung einer neuen Variablen entscheiden, müssen Sie zunächst einen Namen für diese festlegen. Obwohl der Wert dieser Variablen nicht auf Benutzereingaben basiert, gelten für versteckte Variablen dieselben Namensregeln wie für andere Variablen. Nachdem Sie einen Namen gewählt haben, müssen Sie den Datentyp festlegen, den die Variable speichern soll. Versteckte Variablen können nur Zahlen oder Ja/Nein-Werte enthalten.
 
 <img width="615" alt="Bildschirm­foto 2023-02-24 um 12 04 07" src="https://user-images.githubusercontent.com/6544636/221163621-265accbf-8c49-47d3-b5fb-c6e7d1f073d8.png">
@@ -111,7 +111,7 @@ Schließlich können Sie die rechte Seite des Ausdrucks mit einem weiteren Wert 
 
 <img width="614" alt="Bildschirm­foto 2023-02-24 um 12 06 21" src="https://user-images.githubusercontent.com/6544636/221164077-b99425aa-248e-45ce-b503-c612c896de26.png">
 
-### Aktualisierung des Werts einer Variablen
+### Den Wert einer Variablen aktualisieren
 
 Um den Wert einer Variablen zu aktualisieren, müssen Sie zunächst auswählen, welche Variable geändert werden soll. Alle vom Editor erkannten Variablen werden in einer Liste zur Auswahl angezeigt.
 
