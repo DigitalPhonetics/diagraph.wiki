@@ -2,7 +2,7 @@ The dialog editor supports the following keyboard shortcuts:
 
 * `Ctrl + Z` `(⌘ + Z)`: Undo
 * `Ctrl + Y` `(⌘ + Y)`: Redo
-* `Ctrl + F` `(⌘ + F)`: Open the [search panel](https://github.com/DigitalPhonetics/diagraph/wiki/Overview-Features)
+* `Ctrl + F` `(⌘ + F)`: Open the [search panel](https://github.com/DigitalPhonetics/diagraph/wiki/En-Navigation-Features)
 * `Ctrl + Backspace` `(⌘ + Backspace)`: Delete any currently selected items (nodes, answers, and/or edges)
 * `Shift + Click + Drag`: Select multiple items (nodes, answers, and/or edges) at once
 
