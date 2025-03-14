@@ -168,7 +168,7 @@ Das Verbinden von Knoten ist so einfach wie das Klicken auf den Verbindungsport 
 
 <img width="823" alt="Bildschirm­foto 2023-02-24 um 12 56 53" src="https://user-images.githubusercontent.com/6544636/221173495-b0b85065-2174-43d1-b1a0-434dbb3c0d22.png"> <img width="853" alt="Bildschirm­foto 2023-02-24 um 12 51 46" src="https://user-images.githubusercontent.com/6544636/221172530-5c75c089-c747-455e-9d1f-9ac006046b5f.png">
 
-**Hinweis:** Während es möglich ist, rückwärts zu verbinden (von einem Knoten auf der rechten Seite des Arbeitsbereichs zu einem weiter links gelegenen Knoten), müssen Sie immer vom rechten Port (Ausgangsseite des Knotens) zum linken Port (Eingangsseite eines Knotens) verbinden. Es ist nicht möglich, etwas auf der rechten Seite eines Knotens anzuschließen – nur von dieser Seite aus.
+**Hinweis:** Obwohl es möglich ist, rückwärts zu verbinden (von einem Knoten auf der rechten Seite des Arbeitsbereichs zu einem weiter links gelegenen Knoten), müssen Sie immer vom rechten Port (Ausgangsseite des Knotens) zum linken Port (Eingangsseite eines Knotens) verbinden. Es ist nicht möglich, etwas auf der rechten Seite eines Knotens anzuschließen – nur von dieser Seite aus.
 
 # Löschen
 
