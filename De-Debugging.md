@@ -13,7 +13,7 @@ Nach Änderungen lädt das Dialogfenster den aktualisierten Graphen automatisch 
 
 Um den Überblick über Ihre Position im Graphen zu behalten, zoomt die Ansicht im Arbeitsbereich automatisch zu dem gerade aktiven Knoten. So können Sie leicht überprüfen, ob die rechte Seite (Chat-Fenster) mit dem übereinstimmt, was Sie auf der linken Seite (Graph) sehen.
 
-Wenn Sie auf den grünen Play-Button klicken, wird das Debug-Panel geöffnet und automatisch neu gestartet. Falls Sie den Dialog zu einem anderen Zeitpunkt neu starten möchten, können Sie entweder erneut auf den grünen Play-Button in der Menüleiste oder auf den grünen „Restart“-Button im Debug-Panel klicken.
+Wenn Sie auf den grünen Play-Button klicken, wird das Debug-Panel geöffnet und der dialog wird automatisch neu gestartet. Falls Sie den Dialog zu einem anderen Zeitpunkt neu starten möchten, können Sie entweder erneut auf den grünen Play-Button in der Menüleiste oder auf den grünen „Neustart“-Button im Debug-Panel klicken.
 
 <img width="1000" alt="Bildschirm­foto 2023-02-24 um 10 33 03" src="https://user-images.githubusercontent.com/6544636/221143632-e9cf6d77-a2a6-4b20-92bb-8966da9f94bf.png">
 
