@@ -8,7 +8,7 @@
   * Die Mini-Map
 * [Knotentypen](https://github.com/DigitalPhonetics/diagraph/wiki/De-Knotentypen)
   * Welche Knotentypen existieren und ihre Funktionen
-* [Erstellen & Bearbeiten eines Dialogbaums](https://github.com/DigitalPhonetics/diagraph/wiki/De-Erstellen-&-Bearbeiten-eines-Dialogbaums)
+* [Erstellen & Bearbeiten eines Dialogbaums](https://github.com/DigitalPhonetics/diagraph/wiki/De-Erstellung-&-Bearbeitung-eines-Dialogbaums)
   * Neue Knoten erstellen
   * Systemtext und Antworten bearbeiten
   * Fortgeschrittene Knoten erstellen (Variablenknoten, Variablen-Update-Knoten, Logikknoten)
