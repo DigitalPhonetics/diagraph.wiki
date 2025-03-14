@@ -35,11 +35,11 @@ They are similar to Dialog Nodes in that they allow you to define a system utter
 However, in contrast to Dialog Nodes, you won't define a set of expected responses. 
 Instead you just need to choose the _type_ of answer you expect, e.g., number, text, or yes/no, and specify the name of the variable which will store the user's answer.
 
-The answer stored inside a variable and can be used either to fill a template (see [here](https://github.com/DigitalPhonetics/diagraph/wiki/Template-Language) for more details on templates) or as part of more complex logical control.
+The answer stored inside a variable and can be used either to fill a template (see [here](https://github.com/DigitalPhonetics/diagraph/wiki/En-Template-Language) for more details on templates) or as part of more complex logical control.
 
 Variable nodes, like Information Nodes, can only be connected to a single follow-up node, but the values stored within the variable can be accessed at any point later in the dialog.
 
-For more information on how to define variable nodes, see [here](https://github.com/DigitalPhonetics/diagraph/wiki/Creating-&-Editing-a-Dialog-Graph#defining-a-variable-node)
+For more information on how to define variable nodes, see [here](https://github.com/DigitalPhonetics/diagraph/wiki/En-Creating-&-Editing-a-Dialog-Graph#defining-a-variable-node)
 
 **Note:** if you use a variable, make sure that it is defined in all branches of the dialog which make use of it. Additionally, if you delete a variable node or update the variable name, make sure to update all logic nodes, variable update nodes, and templates which made use of that variable.
 
@@ -50,7 +50,7 @@ For more information on how to define variable nodes, see [here](https://github.
 Variable update nodes are a way for you to either update the value of existing variables or create hidden variables which can be used to control the dialog flow, e.g., as loop counters or comparisons. 
 They do not provide output to the end-user.
 
-For more information on how to define variable update nodes, see [here](https://github.com/DigitalPhonetics/diagraph/wiki/Creating-&-Editing-a-Dialog-Graph#defining-a-variable-update-node)
+For more information on how to define variable update nodes, see [here](https://github.com/DigitalPhonetics/diagraph/wiki/En-Creating-&-Editing-a-Dialog-Graph#defining-a-variable-update-node)
 
 ## Logic Nodes
 
@@ -64,6 +64,6 @@ Given a variable, Logic Nodes allow you to define a series of logical conditions
 Each of the conditions can then be connected to a different follow-up node, personalizing the dialog based on previous end-user input.
 For more complex logic, Logic Nodes can also be connected to each other to define branches that require more than one condition or more than one variable.
 
-For more information on defining a logic node, see [here](https://github.com/DigitalPhonetics/diagraph/wiki/Creating-&-Editing-a-Dialog-Graph#defining-a-logic-node)
+For more information on defining a logic node, see [here](https://github.com/DigitalPhonetics/diagraph/wiki/En-Creating-&-Editing-a-Dialog-Graph#defining-a-logic-node)
 
 **Note:** When creating a logic node, don't forget to specify which variable you plan to base the different branches on. And if that variable is changed or deleted, don't forget to also update the logic node.
