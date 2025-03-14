@@ -3,9 +3,10 @@
 Es gibt fünf Arten von Knoten, die zum Erstellen von Dialogbäumen verwendet werden können (ein Beispiel für jeden Typ ist unten dargestellt). In den folgenden Abschnitten wird jeder Knoten detailliert beschrieben.
 
 <img width="1495" alt="Bildschirmfoto 2023-02-23 um 15 00 30" src="https://user-images.githubusercontent.com/6544636/220929156-c59c01df-6c07-46f3-9c95-72415b34e16b.png">
-Knoten
 
-# Dialogknoten
+# Knoten
+
+## Dialogknoten
 
 <img width="351" alt="Bildschirmfoto 2023-02-23 um 15 06 39" src="https://user-images.githubusercontent.com/6544636/220930634-12b0a3a4-5d55-47cd-876e-3304e432b472.png">
 
@@ -41,19 +42,21 @@ Die gespeicherte Variable kann dann entweder zur Befüllung einer Vorlage (siehe
 
 Mehr Informationen zur Definition von Variablenknoten findest du [hier](https://github.com/DigitalPhonetics/diagraph/wiki/De-Erstellung-&-Bearbeitung-eines-Dialogbaums#Variablenknoten-erstellen).
 
-Hinweis: Falls du eine Variable nutzt, stelle sicher, dass sie in allen Dialogzweigen definiert ist, in denen sie verwendet wird. Falls du einen Variablenknoten löschst oder seinen Namen änderst, denke daran, alle Logikknoten, Variablenaktualisierungsknoten und Vorlagen zu aktualisieren, die auf diese Variable zugreifen.
+**Hinweis:** Falls du eine Variable nutzt, stelle sicher, dass sie in allen Dialogzweigen definiert ist, in denen sie verwendet wird. Falls du einen Variablenknoten löschst oder seinen Namen änderst, denke daran, alle Logikknoten, Variablenaktualisierungsknoten und Vorlagen zu aktualisieren, die auf diese Variable zugreifen.
 
-Variablenaktualisierungsknoten
+## Variablenaktualisierungsknoten
 
 <img width="273" alt="Bildschirmfoto 2023-02-23 um 15 29 51" src="https://user-images.githubusercontent.com/6544636/220936217-e9743730-5b8f-460b-9fbd-6d107b8f75cc.png">
+
 Variablenaktualisierungsknoten ermöglichen es, bestehende Variablen zu aktualisieren oder versteckte Variablen zu erstellen, die zur Steuerung des Dialogflusses genutzt werden können, z. B. als Zähler oder für Vergleiche.
 Diese Knoten erzeugen keine Ausgabe für den Nutzer.
 
 Mehr Informationen zur Definition von Variablenaktualisierungsknoten findest du [hier](https://github.com/DigitalPhonetics/diagraph/wiki/De-Erstellung-&-Bearbeitung-eines-Dialogbaums#Variablenaktualisierungsknoten-erstellen).
 
-Logikknoten
+## Logikknoten
 
 <img width="296" alt="Bildschirmfoto 2023-02-23 um 15 31 27" src="https://user-images.githubusercontent.com/6544636/220936560-ba33c5e0-8bd9-402c-afda-ab48d04400b5.png">
+
 Logikknoten dienen ausschließlich der Steuerung des Dialogflusses und ermöglichen es, den Dialog basierend auf gespeicherten Variablenwerten in unterschiedliche Richtungen zu verzweigen.
 Dieser Knotentyp gibt keine Ausgabe an den Nutzer aus.
 
@@ -63,4 +66,4 @@ Für komplexere Logiken können mehrere Logikknoten miteinander verbunden werden
 
 Mehr Informationen zur Definition von Logikknoten findest du [hier](https://github.com/DigitalPhonetics/diagraph/wiki/De-Erstellung-&-Bearbeitung-eines-Dialogbaums#variablenknoten-erstellen#Logikknoten-erstellen).
 
-Hinweis: Beim Erstellen eines Logikknotens nicht vergessen, anzugeben, welche Variable für die Bedingungsauswertung verwendet wird. Falls diese Variable geändert oder gelöscht wird, sollte auch der Logikknoten entsprechend aktualisiert werden.
+**Hinweis:** Beim Erstellen eines Logikknotens nicht vergessen, anzugeben, welche Variable für die Bedingungsauswertung verwendet wird. Falls diese Variable geändert oder gelöscht wird, sollte auch der Logikknoten entsprechend aktualisiert werden.
