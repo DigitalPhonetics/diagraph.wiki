@@ -127,6 +127,43 @@ Alternativ können Sie auf der rechten Seite einen Operator und ein Argument hin
 
 Vergessen Sie nicht, vor dem Schließen auf „Speichern“ zu klicken!
 
+
+## Logikknoten erstellen
+
+Um mit der Bearbeitung eines Logikknotens zu beginnen, müssen Sie zunächst die Variable auswählen, deren Wert Sie zur Verzweigung Ihres Dialogs verwenden möchten. Um die Variable festzulegen, können Sie doppelt auf das orange umrandete Feld oben im Knoten klicken.
+
+<img width="146" alt="Bildschirm­foto 2023-02-24 um 12 29 30" src="https://user-images.githubusercontent.com/6544636/221168585-c36b75e2-7193-4bba-befd-5cfab96adb37.png"> <img width="146" alt="Bildschirm­foto 2023-02-24 um 12 32 41" src="https://user-images.githubusercontent.com/6544636/221169106-6a51eafe-8645-4225-a5f7-144cb7076482.png">
+
+Dadurch wird ein Pop-up-Fenster geöffnet, in dem Sie aus einer Liste der im Editor gefundenen Knoten auswählen können.
+
+<img width="619" alt="Bildschirm­foto 2023-02-24 um 12 33 29" src="https://user-images.githubusercontent.com/6544636/221169234-b2451317-4f2f-4fa6-877c-38cee43e6139.png">
+
+Vergessen Sie nicht, auf „Speichern“ zu klicken, bevor Sie das Fenster schließen.
+
+Sobald Sie die Variable hinzugefügt haben, können Sie definieren, unter welchen Bedingungen der Dialog verzweigt werden soll. Dazu klicken Sie auf das Bearbeitungssymbol oben rechts im Logikknoten.
+
+<img width="177" alt="Bildschirm­foto 2023-02-24 um 12 36 17" src="https://user-images.githubusercontent.com/6544636/221169713-db3b9eca-d848-4541-8262-48a4f37238c6.png">
+
+Klicken Sie dann auf den blauen Button, um eine neue Bedingung hinzuzufügen.
+
+<img width="177" alt="Bildschirm­foto 2023-02-24 um 12 36 34" src="https://user-images.githubusercontent.com/6544636/221169775-c7f4f381-9e84-4c13-af82-7502cfdacb79.png"> 
+<img width="262" alt="Bildschirm­foto 2023-02-24 um 12 36 55" src="https://user-images.githubusercontent.com/6544636/221169824-3ce90507-b415-461f-a09c-f4ed3de3c2a9.png">
+
+Wenn Ihre Variable eine Ja/Nein-Antwort enthält, wird der Knoten automatisch mit den Bedingungen „True“ und „Else“ gefüllt.
+
+<img width="160" alt="Bildschirm­foto 2023-02-24 um 12 40 43" src="https://user-images.githubusercontent.com/6544636/221170606-e4d6b302-b01e-45f0-aeae-eaee8b149c6f.png">
+
+Andernfalls können Sie eine Bedingung bearbeiten, indem Sie im Bearbeitungsmodus darauf doppelklicken. Dadurch wird das Bedingungseditor-Fenster geöffnet, in dem Sie festlegen können, unter welchen Umständen eine Dialogverzweigung ausgewählt werden soll.
+
+<img width="613" alt="Bildschirm­foto 2023-02-24 um 12 41 16" src="https://user-images.githubusercontent.com/6544636/221170694-63a0ca92-d41f-4d6f-ac5d-7d3fbead01b4.png">
+
+Je nach gewählter Variablenart stehen unterschiedliche Bedingungen zur Verfügung.
+
+<img width="617" alt="Bildschirm­foto 2023-02-24 um 12 41 45" src="https://user-images.githubusercontent.com/6544636/221170788-1963162f-209e-45fc-925e-1a9d05cb499f.png"> 
+<img width="610" alt="Bildschirm­foto 2023-02-24 um 12 46 45" src="https://user-images.githubusercontent.com/6544636/221171694-1b856587-9711-47ae-b3c2-5a1017c0cf71.png">
+
+Vergessen Sie nicht, auf „Speichern“ zu klicken, bevor Sie den Bedingungseditor schließen.
+
 # Knoten verbinden
 
 Das Verbinden von Knoten ist so einfach wie das Klicken auf den Verbindungsport auf der rechten Seite eines Knotens und das Ziehen zum Verbindungsport auf der linken Seite des Knotens, den Sie anschließen möchten.
