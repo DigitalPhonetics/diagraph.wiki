@@ -12,7 +12,7 @@ Der erste Tab im Suchpanel ist das Suchmenü. Hier können Sie beliebigen Text i
 
 <img width="410" alt="Bildschirm­foto 2023-02-24 um 13 36 24" src="https://user-images.githubusercontent.com/6544636/221180542-a66cb716-b22c-425b-847d-ef2d05ce04af.png">
 
-Die Suchfunktion verwendet sogenannte „Fuzzy Matching“, sodass die Knoten nach Relevanz geordnet angezeigt werden – beginnend mit denen, die am genauesten übereinstimmen.
+Die Suchfunktion verwendet sogenannte „Fuzzy Matching“, um auch ähnliche Ergebnisse zu zeigen, sodass die Knoten nach Relevanz geordnet angezeigt werden – beginnend mit denen, die am genauesten übereinstimmen.
 
 **Hinweis:** Derzeit durchsucht die Suche nur die Systemausgabe jedes Knotens. Erwartete Antworten oder logische Bedingungen werden nicht berücksichtigt.
 
