@@ -21,7 +21,7 @@
   * Suche
   * Tags
   * Links
-* [Template-Sprache](https://github.com/DigitalPhonetics/diagraph/wiki/De-Templatesprache)
+* [Template-Sprache](https://github.com/DigitalPhonetics/diagraph/wiki/De-Template%E2%80%90Sprache)
   * Tabellen
   * Einführung in die Template-Sprache
 * [Tastenkombinationen](https://github.com/DigitalPhonetics/diagraph/wiki/De-Tastenkombinationen)
