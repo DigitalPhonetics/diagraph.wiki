@@ -1,5 +1,8 @@
 
-# Welcome to the DIAGRAPH User Manual
+# Choose Your Preferred Language
+
+- [English](https://github.com/DigitalPhonetics/diagraph/wiki/En_Overview)
+- [Deutsch](https://github.com/DigitalPhonetics/diagraph/wiki/De_Ueberblick)
 
 Here you can find information about the following topics:
 * [Managing Graphs](https://github.com/DigitalPhonetics/diagraph/wiki/Managing-and-Distributing-Dialog-Graphs)
