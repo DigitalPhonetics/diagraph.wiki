@@ -1,6 +1,6 @@
 # Dialoggraphen Verwalten
 
-Die Seite zur Verwaltung von Dialoggraphen ist die Standardseite des Designer-Tools und die erste Seite, die Sie nach dem Einloggen siehst.
+Die Seite zur Verwaltung von Dialoggraphen ist die Standardseite des Designer-Tools und die erste Seite, die Sie nach dem Einloggen sehen werden.
 
 Sobald Sie ein Konto haben, können Sie bis zu 10 Dialoggraphen erstellen und sie in der Verwaltungsansicht verwalten. Jeder Graph kann individuell benannt, bearbeitet oder gelöscht werden.
 
@@ -8,7 +8,7 @@ Sobald Sie ein Konto haben, können Sie bis zu 10 Dialoggraphen erstellen und si
 
 ## Dialogsysteme Teilen
 
-Zusätzlich generiert jeder Graph einen teilbaren Link (siehe obige Ansicht) zum Dialogsystem. Dieser Link kann weitergegeben oder eingebettet werden, sodass andere mit deinem Dialogsystem interagieren können.
+Zusätzlich generiert jeder Graph einen teilbaren Link (siehe obige Ansicht) zu dem vom Dialogbaum definierten Dialogsystem. Dieser Link kann weitergegeben oder eingebettet werden, sodass andere mit deinem Dialogsystem interagieren können.
 
 Die teilbare Chat-Ansicht sieht folgendermaßen aus:
 
