@@ -30,7 +30,7 @@ Der Editor hat eine Oberfläche, die Ihnen aus Textverarbeitungsprogrammen wie M
 
 <img width="700" alt="Bildschirm­foto 2023-02-23 um 18 01 21" src="https://user-images.githubusercontent.com/6544636/220977527-12117c1b-e345-47a9-8749-df2846f596b0.png">
 
-Hinweis: Um Ihre Änderungen zu speichern, klicken Sie auf die Schaltfläche „Speichern“. Wenn Sie auf X klicken oder außerhalb des Editors klicken, wird der Editor geschlossen und Ihre Änderungen gehen verloren.
+**Hinweis:** Um Ihre Änderungen zu speichern, klicken Sie auf die Schaltfläche „Speichern“. Wenn Sie auf X klicken oder außerhalb des Editors klicken, wird der Editor geschlossen und Ihre Änderungen gehen verloren.
 
 ## Benutzerantworten hinzufügen
 
