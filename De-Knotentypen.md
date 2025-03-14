@@ -15,7 +15,7 @@ Diese Knoten erlauben es, eine Systemäußerung zu definieren (eine Art von Info
 
 Jede von diesen Antwortprototypen wird zur Laufzeit mit der tatsächlichen Eingabe des Nutzers abgeglichen, um die passendste Antwort zu bestimmen und damit festzulegen, zu welchem Knoten im Diagramm als Nächstes gesprungen wird.
 
-Falls die Intent-Erkennung fehlschlägt, kannst du Synonyme für eine Nutzerantwort hinzufügen, indem Sie eine weitere mögliche Antwort mit anderem Text definierst und sie mit demselben Folgeknoten verbinden.
+Falls die Intent-Erkennung aber fehlschlägt, können Sie neue Synonyme für eine Nutzerantwort hinzufügen, indem Sie eine weitere mögliche Antwort mit anderem Text definierst und sie mit demselben Folgeknoten verbinden.
 
 ## Informationsknoten
 
@@ -25,7 +25,7 @@ Informationsknoten geben dem Nutzer Informationen aus, ohne eine Antwort zu erwa
 
 Sie eignen sich beispielsweise, um dem Nutzer Hinweise oder Warnungen zu geben, wenn keine Entscheidung oder Antwort erforderlich ist.
 Auf diese Weise lassen sich lange Systemantworten in kürzere, leichter verständliche Abschnitte aufteilen, um eine Überforderung des Nutzers zu vermeiden.
-Für solche Anwendungsfälle kannst du mehrere Informationsknoten mit einem einzelnen Dialogknoten oder Variablenknoten kombinieren, um einen langen Text in mehrere Teile zu unterteilen, bevor eine Frage gestellt wird.
+Für solche Anwendungsfälle können Sie mehrere Informationsknoten mit einem einzelnen Dialogknoten oder Variablenknoten kombinieren, um einen langen Text in mehrere Teile zu unterteilen, bevor eine Frage gestellt wird.
 
 ## Variablenknoten
 
@@ -33,8 +33,8 @@ Für solche Anwendungsfälle kannst du mehrere Informationsknoten mit einem einz
 
 Variablenknoten ermöglichen es, Nutzereingaben abzufragen und deren Antwort in einer Variablen für die spätere Nutzung zu speichern.
 Sie ähneln Dialogknoten darin, dass sie eine Systemäußerung definieren und eine Antwort vom Nutzer erwarten.
-Im Gegensatz zu Dialogknoten legst du hier jedoch keine festen Antwortmöglichkeiten fest.
-Stattdessen gibst du lediglich den Typ der erwarteten Antwort an, z. B. Zahl, Text oder Ja/Nein, und den Namen der Variablen, die die Antwort speichern soll.
+Im Gegensatz zu Dialogknoten legen Sie hier jedoch keine direkte Antwortmöglichkeiten fest.
+Stattdessen geben Sie lediglich den Typ der erwarteten Antwort an, z. B. Zahl, Text oder Ja/Nein, und den Namen der Variablen, die die Antwort speichern soll.
 
 Die gespeicherte Variable kann dann entweder zur Befüllung einer Vorlage (siehe [hier](https://github.com/DigitalPhonetics/diagraph/wiki/De-Template-Sprache) für Details zur Vorlagensprache) oder für komplexere logische Steuerungen verwendet werden.
 
