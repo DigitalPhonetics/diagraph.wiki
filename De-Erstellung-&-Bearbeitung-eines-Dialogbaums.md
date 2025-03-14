@@ -26,7 +26,7 @@ Um das Feld leichter zu finden, wird es gelb hervorgehoben, wenn Sie mit der Mau
 
 Doppelklicken Sie auf dieses Feld, um einen Texteditor zu öffnen, mit dem Sie die Systemausgabe formatieren können.
 
-Der Editor hat eine Oberfläche, die Ihnen aus Textverarbeitungsprogrammen wie Microsoft Word bekannt vorkommen sollte. Hier können Sie Aufzählungen, Bilder oder Links hinzufügen sowie die Textgröße, Farbe, Hervorhebung, Schriftgewicht usw. ändern.
+Der Editor hat eine Oberfläche, die Ihnen aus Textverarbeitungsprogrammen wie Microsoft Word bekannt vorkommen sollte. Hier können Sie Aufzählungen, Bilder oder Links hinzufügen sowie die Textgröße, Farbe, Hervorhebung, Schriftgewicht, usw. ändern.
 
 <img width="700" alt="Bildschirm­foto 2023-02-23 um 18 01 21" src="https://user-images.githubusercontent.com/6544636/220977527-12117c1b-e345-47a9-8749-df2846f596b0.png">
 
