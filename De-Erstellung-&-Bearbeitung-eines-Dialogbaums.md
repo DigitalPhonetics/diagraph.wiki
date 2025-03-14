@@ -142,7 +142,7 @@ Sobald Sie die Variable hinzugefügt haben, können Sie definieren, unter welche
 
 <img width="177" alt="Bildschirm­foto 2023-02-24 um 12 36 17" src="https://user-images.githubusercontent.com/6544636/221169713-db3b9eca-d848-4541-8262-48a4f37238c6.png">
 
-Klicken Sie dann auf den blauen Button, um eine neue Bedingung hinzuzufügen.
+Klicken Sie dann auf den blauen Knopf, um eine neue Bedingung hinzuzufügen.
 
 <img width="177" alt="Bildschirm­foto 2023-02-24 um 12 36 34" src="https://user-images.githubusercontent.com/6544636/221169775-c7f4f381-9e84-4c13-af82-7502cfdacb79.png"> 
 <img width="262" alt="Bildschirm­foto 2023-02-24 um 12 36 55" src="https://user-images.githubusercontent.com/6544636/221169824-3ce90507-b415-461f-a09c-f4ed3de3c2a9.png">
