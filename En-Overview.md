@@ -1,31 +1,31 @@
 # Topics
 
-* [Managing Graphs](https://github.com/DigitalPhonetics/diagraph/wiki/En_Managing-and-Distributing-Dialog-Graphs)
+* [Managing Graphs](https://github.com/DigitalPhonetics/diagraph/wiki/En-Managing-and-Distributing-Dialog-Graphs)
   * How to create new graphs or rename, edit, or delete existing dialog systems
   * Where to find the sharable link to distribute or embed one of your dialog systems
-* [Workspace Overview](https://github.com/DigitalPhonetics/diagraph/wiki/En_Workspace-Overview)
+* [Workspace Overview](https://github.com/DigitalPhonetics/diagraph/wiki/En-Workspace-Overview)
   * What tools are available
   * How to navigate
   * The mini-map
-* [Node Types](https://github.com/DigitalPhonetics/diagraph/wiki/En_Node-Types)
+* [Node Types](https://github.com/DigitalPhonetics/diagraph/wiki/En-Node-Types)
   * What types of nodes exist and what each of them does
-* [Creating & Editing a Dialog Graph](https://github.com/DigitalPhonetics/diagraph/wiki/En_Creating-&-Editing-a-Dialog-Graph)
+* [Creating & Editing a Dialog Graph](https://github.com/DigitalPhonetics/diagraph/wiki/En-Creating-&-Editing-a-Dialog-Graph)
   * Creating new nodes
   * Editing system text and answers
   * Creating advanced nodes (variable nodes, variable update nodes, logic nodes)
   * Connecting nodes
   * Deleting nodes
-* [Debugging](https://github.com/DigitalPhonetics/diagraph/wiki/En_Debugging)
+* [Debugging](https://github.com/DigitalPhonetics/diagraph/wiki/En-Debugging)
   * How to open the debug panel
   * Intro to the debug chat and the variable tracker
-* [Overview Features](https://github.com/DigitalPhonetics/diagraph/wiki/En_Navigation_Features)
+* [Overview Features](https://github.com/DigitalPhonetics/diagraph/wiki/En-Navigation_Features)
   * Search
   * Tags
   * Tables
   * Links
-* [Template Language](https://github.com/DigitalPhonetics/diagraph/wiki/En_Template-Language)
+* [Template Language](https://github.com/DigitalPhonetics/diagraph/wiki/En-Template-Language)
   * Intro to template language 
-* [Keyboard Shortcuts](https://github.com/DigitalPhonetics/diagraph/wiki/En_Keyboard-Shortcuts)
+* [Keyboard Shortcuts](https://github.com/DigitalPhonetics/diagraph/wiki/En-Keyboard-Shortcuts)
   * What keyboard shortcuts are supported
 
 
