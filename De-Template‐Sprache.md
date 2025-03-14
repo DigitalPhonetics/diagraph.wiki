@@ -9,7 +9,7 @@ Diese Werte können dann mit der Vorlagen-Sprache abgerufen werden, die im folge
 
 # Template-Sprache
 
-Alles, was zwischen {{ und }} steht, wird als Ausdruck interpretiert und ausgewertet. Das Ergebnis dieses Ausdrucks wird dem Nutzer ausgegeben.
+Alles, was zwischen `{{` und `}}` steht, wird als Ausdruck interpretiert und ausgewertet. Das Ergebnis dieses Ausdrucks wird dem Nutzer ausgegeben.
 
 Beispiele:
 
