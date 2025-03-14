@@ -70,7 +70,7 @@ Da die Folgeknoten mit der Antwort und nicht mit deren Position verbunden sind, 
 
 ## Variablenknoten erstellen
 
-Wie Dialog- und Informationsknoten werden Variablenknoten verwendet, um dem Benutzer Text auszugeben (in diesem Fall eine Frage). Der erste Schritt besteht darin, [zu definieren, was das System genau sagen soll](https://github.com/DigitalPhonetics/diagraph/wiki/De-Erstellung-%26-Bearbeitung-eines-Dialogbaums#Systemausgabe-hinzufügen).
+Wie Dialog- und Informationsknoten werden Variablenknoten verwendet, um dem Benutzer Text auszugeben (in diesem Fall eine Frage). Der erste Schritt besteht darin, [zu definieren, was das System genau ausgeben soll](https://github.com/DigitalPhonetics/diagraph/wiki/De-Erstellung-%26-Bearbeitung-eines-Dialogbaums#Systemausgabe-hinzufügen).
 
 Sobald dies geschehen ist, müssen Sie festlegen, welche Art von Eingabe Sie vom Benutzer erwarten und unter welchem Namen diese Eingabe für die spätere Verwendung gespeichert werden soll. Dazu klicken Sie auf den Text im lila Kasten in der Mitte des Knotens. Standardmäßig steht dort „VAR_NAME“. Sobald Sie Ihrer Variablen einen Namen gegeben haben, wird dieser anstelle des Platzhalters angezeigt.
 
