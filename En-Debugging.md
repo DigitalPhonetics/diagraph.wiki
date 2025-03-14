@@ -11,7 +11,7 @@ The largest part of the debug panel is taken up with the chat window. Here you c
 
 After making changes, the dialog window automatically loads the updated graph and will and will utilise the new changes starting from the next node.
 
-To help keep an overview of where you are in the graph, the view shown in the workspace will automatically zoom to the node currently being outputted. This way you can easily verify that what you defined on the right side (graph) matches what you actually see on the left side (chat window).
+To help keep an overview of where you are in the graph, the view shown in the workspace will automatically zoom to the node currently being outputted. This way you can easily verify that what you defined on the right side (chat window) matches what you actually see on the left side (graph).
 
 When clicking on the green play button, the debug panel will be opened and automatically restarted. However if you want to restart the dialog at any other time, you just need to click either the green play button in the menu bar again or the green "restart" button in the debug panel.
 
