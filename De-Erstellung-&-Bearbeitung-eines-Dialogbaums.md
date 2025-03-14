@@ -80,7 +80,7 @@ Beim Öffnen des Variablen-Editor-Fensters werden Sie zunächst aufgefordert, ei
 
 **Hinweis:** Wenn Sie später auf Variablen verweisen (in Logikknoten, Variablenaktualisierungsknoten oder mit der Templatesyntax), müssen Sie den Namen exakt so schreiben, wie Sie ihn beim Erstellen des Variablenknotens eingegeben haben (also in Großbuchstaben und ohne Leerzeichen). Andernfalls wird er als normaler Text verarbeitet.
 
-Anschließend müssen Sie angeben, welche Art von Antwort Sie vom Benutzer erwarten: Text, Zahl oder Ja/Nein. Dies wird von der Dialogrichtlinie verwendet, um sicherzustellen, dass der Benutzer die richtige Art von Antwort gibt (z. B. nicht „blau“ angibt, wenn nach der Körpergröße gefragt wird). Es wird auch von Logikknoten und Variablenaktualisierungsknoten genutzt, um sicherzustellen, dass nur sinnvolle Vergleiche und mathematische Operationen angeboten werden (z. B. nicht „blau“ durch 2 teilen oder prüfen, ob „ja“ größer als 5 ist).
+Anschließend müssen Sie angeben, welche Art von Antwort Sie vom Benutzer erwarten: Text, Zahl oder Ja/Nein. Dies wird von der Dialog-Policy verwendet, um sicherzustellen, dass die Art von Nutzerantwort zu der Systemfrage passt (z. B. nicht „blau“ angibt, wenn nach der Körpergröße gefragt wird). Es wird auch von Logikknoten und Variablenaktualisierungsknoten genutzt, um sicherzustellen, dass nur sinnvolle Vergleiche und mathematische Operationen angeboten werden (z. B. nicht „blau“ durch 2 teilen oder prüfen, ob „ja“ größer als 5 ist).
 
 <img width="612" alt="Bildschirm­foto 2023-02-24 um 11 54 34" src="https://user-images.githubusercontent.com/6544636/221161606-ca76d4cd-2d8c-4feb-b81d-7e14a5829d4f.png">
 
