@@ -10,7 +10,7 @@ Es gibt fünf Arten von Knoten, die zum Erstellen von Dialogbäumen verwendet we
 
 <img width="351" alt="Bildschirmfoto 2023-02-23 um 15 06 39" src="https://user-images.githubusercontent.com/6544636/220930634-12b0a3a4-5d55-47cd-876e-3304e432b472.png">
 
-Dialogknoten sind die grundlegenden Bausteine des Dialogdiagramms und ermöglichen verzweigte Dialogverläufe.
+Dialogknoten sind die grundlegenden Bausteine des Dialogbaums und ermöglichen verzweigte Dialogverläufe.
 Diese Knoten erlauben es, eine Systemäußerung zu definieren (eine Art von Information oder Frage, die dem Nutzer präsentiert wird) und eine begrenzte Anzahl an möglichen Antwortprototypen des Nutzers zu hinterlegen (eine Liste der verschiedenen Antworten, die ein Nutzer auf diesen Knoten geben könnte).
 
 Jede von Ihnen definierte Nutzerantwort wird zur Laufzeit mit der tatsächlichen Eingabe des Nutzers abgeglichen, um die passendste Antwort zu bestimmen und damit festzulegen, zu welchem Knoten im Diagramm als Nächstes gesprungen wird.
