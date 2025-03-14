@@ -60,13 +60,6 @@ If you no longer wish to include a tag in the graph, you can also delete it from
 
 <img width="394" alt="Bildschirm­foto 2023-02-24 um 14 07 21" src="https://user-images.githubusercontent.com/6544636/221186218-2d35b695-9a7f-430c-b36b-954d09c2905b.png">
 
-## Table Upload
-
-To help reduce the number of nodes needed to provide answers to similar questions, you can also upload a table where all of the possible user inputs are given in one column and the corresponding output is given in a second. To do this, open the search panel and navigate to the "Tables" tab. Here you can upload a table in .csv format.
-
-<img width="392" alt="Bildschirm­foto 2023-02-24 um 14 07 48" src="https://user-images.githubusercontent.com/6544636/221186304-7fed6da3-416f-4d45-88e8-993b0a62d83d.png">
-
-TODO
 
 ## Link View
 
