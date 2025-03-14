@@ -126,3 +126,27 @@ Alternativ können Sie auf der rechten Seite einen Operator und ein Argument hin
 <img width="612" alt="Bildschirm­foto 2023-02-24 um 12 28 04" src="https://user-images.githubusercontent.com/6544636/221168215-b9ef8a7f-cc72-4183-a612-79dc0f4b535e.png">
 
 Vergessen Sie nicht, vor dem Schließen auf „Speichern“ zu klicken!
+
+# Knoten verbinden
+
+Das Verbinden von Knoten ist so einfach wie das Klicken auf den Verbindungsport auf der rechten Seite eines Knotens und das Ziehen zum Verbindungsport auf der linken Seite des Knotens, den Sie anschließen möchten.
+
+<img width="823" alt="Bildschirm­foto 2023-02-24 um 12 56 53" src="https://user-images.githubusercontent.com/6544636/221173495-b0b85065-2174-43d1-b1a0-434dbb3c0d22.png"> <img width="853" alt="Bildschirm­foto 2023-02-24 um 12 51 46" src="https://user-images.githubusercontent.com/6544636/221172530-5c75c089-c747-455e-9d1f-9ac006046b5f.png">
+
+**Hinweis:** Während es möglich ist, rückwärts zu verbinden (von einem Knoten auf der rechten Seite des Arbeitsbereichs zu einem weiter links gelegenen Knoten), müssen Sie immer vom rechten Port (Ausgangsseite des Knotens) zum linken Port (Eingangsseite eines Knotens) verbinden. Es ist nicht möglich, etwas auf der rechten Seite eines Knotens anzuschließen – nur von dieser Seite aus.
+
+# Löschen
+
+Falls Sie versehentlich einen Knoten, eine Antwort/Bedingung oder eine Verbindung erstellt haben, die Sie nicht möchten, können Sie entweder die Rückgängig-Taste verwenden, um eine Aktion rückgängig zu machen, oder den Löschmodus aktivieren, um das unerwünschte Element zu entfernen.
+
+Um den Löschmodus zu aktivieren, klicken Sie auf das Mülleimer-Symbol in der Menüleiste.
+
+<img width="449" alt="Bildschirm­foto 2023-02-24 um 12 58 41" src="https://user-images.githubusercontent.com/6544636/221173790-1bf3f9c8-9dd4-496a-8f84-fedffeaf321b.png">
+
+Sobald der Löschmodus aktiviert ist, wird das Mülleimer-Symbol rot, und alles, worauf Sie klicken (Knoten, Verbindungen oder Antworten/Bedingungen), wird gelöscht.
+
+<img width="452" alt="Bildschirm­foto 2023-02-24 um 13 00 55" src="https://user-images.githubusercontent.com/6544636/221174171-4fc9829b-af25-49f8-ba4e-a1a85738a775.png">
+
+Sobald Sie etwas gelöscht haben, wird der Löschmodus automatisch deaktiviert.
+
+Um mehrere Elemente auf einmal zu löschen, siehe die [Tastenkombinationen-Seite](https://github.com/DigitalPhonetics/diagraph/wiki/De-Tastenkombinationen).
