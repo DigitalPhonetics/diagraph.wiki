@@ -13,9 +13,9 @@ Es gibt fünf Arten von Knoten, die zum Erstellen von Dialogbäumen verwendet we
 Dialogknoten sind die grundlegenden Bausteine des Dialogdiagramms und ermöglichen verzweigte Dialogverläufe.
 Diese Knoten erlauben es, eine Systemäußerung zu definieren (eine Art von Information oder Frage, die dem Nutzer präsentiert wird) und eine begrenzte Anzahl an möglichen Antwortprototypen des Nutzers zu hinterlegen (eine Liste der verschiedenen Antworten, die ein Nutzer auf diesen Knoten geben könnte).
 
-Jede von dir definierte Nutzerantwort wird zur Laufzeit mit der tatsächlichen Eingabe des Nutzers abgeglichen, um die passendste Antwort zu bestimmen und damit festzulegen, zu welchem Knoten im Diagramm als Nächstes gesprungen wird.
+Jede von Ihnen definierte Nutzerantwort wird zur Laufzeit mit der tatsächlichen Eingabe des Nutzers abgeglichen, um die passendste Antwort zu bestimmen und damit festzulegen, zu welchem Knoten im Diagramm als Nächstes gesprungen wird.
 
-Falls die Intent-Erkennung fehlschlägt, kannst du Synonyme für eine Nutzerantwort hinzufügen, indem du eine weitere mögliche Antwort mit anderem Text definierst und sie mit demselben Folgeknoten verbindest.
+Falls die Intent-Erkennung fehlschlägt, kannst du Synonyme für eine Nutzerantwort hinzufügen, indem Sie eine weitere mögliche Antwort mit anderem Text definierst und sie mit demselben Folgeknoten verbinden.
 
 ## Informationsknoten
 
@@ -40,9 +40,9 @@ Die gespeicherte Variable kann dann entweder zur Befüllung einer Vorlage (siehe
 
 Ähnlich wie Informationsknoten können Variablenknoten nur mit einem einzigen Folgeknoten verbunden werden, aber die gespeicherten Werte können jederzeit später im Dialogverlauf verwendet werden.
 
-Mehr Informationen zur Definition von Variablenknoten findest du [hier](https://github.com/DigitalPhonetics/diagraph/wiki/De-Erstellung-&-Bearbeitung-eines-Dialogbaums#Variablenknoten-erstellen).
+Mehr Informationen zur Definition von Variablenknoten finden Sie [hier](https://github.com/DigitalPhonetics/diagraph/wiki/De-Erstellung-&-Bearbeitung-eines-Dialogbaums#Variablenknoten-erstellen).
 
-**Hinweis:** Falls du eine Variable nutzt, stelle sicher, dass sie in allen Dialogzweigen definiert ist, in denen sie verwendet wird. Falls du einen Variablenknoten löschst oder seinen Namen änderst, denke daran, alle Logikknoten, Variablenaktualisierungsknoten und Vorlagen zu aktualisieren, die auf diese Variable zugreifen.
+**Hinweis:** Falls Sie eine Variable nutzten, stellen Sie sicher, dass sie in allen Dialogzweigen definiert ist, in denen sie verwendet wird. Falls Sie einen Variablenknoten löschsen oder seinen Namen ändern, denken Sie daran, alle Logikknoten, Variablenaktualisierungsknoten und Vorlagen zu aktualisieren, die auf diese Variable zugreifen.
 
 ## Variablenaktualisierungsknoten
 
@@ -51,7 +51,7 @@ Mehr Informationen zur Definition von Variablenknoten findest du [hier](https://
 Variablenaktualisierungsknoten ermöglichen es, bestehende Variablen zu aktualisieren oder versteckte Variablen zu erstellen, die zur Steuerung des Dialogflusses genutzt werden können, z. B. als Zähler oder für Vergleiche.
 Diese Knoten erzeugen keine Ausgabe für den Nutzer.
 
-Mehr Informationen zur Definition von Variablenaktualisierungsknoten findest du [hier](https://github.com/DigitalPhonetics/diagraph/wiki/De-Erstellung-&-Bearbeitung-eines-Dialogbaums#Variablenaktualisierungsknoten-erstellen).
+Mehr Informationen zur Definition von Variablenaktualisierungsknoten finden Sie [hier](https://github.com/DigitalPhonetics/diagraph/wiki/De-Erstellung-&-Bearbeitung-eines-Dialogbaums#Variablenaktualisierungsknoten-erstellen).
 
 ## Logikknoten
 
@@ -64,6 +64,6 @@ Logikknoten erlauben es, eine Reihe logischer Bedingungen für eine Variable zu 
 Jede Bedingung kann mit einem anderen Folgeknoten verbunden werden, um den Dialog basierend auf vorherigen Nutzereingaben zu personalisieren.
 Für komplexere Logiken können mehrere Logikknoten miteinander verbunden werden, um Verzweigungen zu erstellen, die mehrere Bedingungen oder Variablen berücksichtigen.
 
-Mehr Informationen zur Definition von Logikknoten findest du [hier](https://github.com/DigitalPhonetics/diagraph/wiki/De-Erstellung-&-Bearbeitung-eines-Dialogbaums#variablenknoten-erstellen#Logikknoten-erstellen).
+Mehr Informationen zur Definition von Logikknoten finden Sie [hier](https://github.com/DigitalPhonetics/diagraph/wiki/De-Erstellung-&-Bearbeitung-eines-Dialogbaums#variablenknoten-erstellen#Logikknoten-erstellen).
 
 **Hinweis:** Beim Erstellen eines Logikknotens nicht vergessen, anzugeben, welche Variable für die Bedingungsauswertung verwendet wird. Falls diese Variable geändert oder gelöscht wird, sollte auch der Logikknoten entsprechend aktualisiert werden.
