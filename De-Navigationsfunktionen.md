@@ -30,19 +30,19 @@ Mit Tags können Sie verschiedene Bereiche Ihres Graphen kennzeichnen. Dies kann
 
 ### Tags hinzufügen/entfernen
 
-Alle Knotentypen unterstützen das Hinzufügen von Tags. Um ein Tag hinzuzufügen, klicken Sie zunächst auf das Bearbeitungssymbol oben rechts am Knoten. Sobald der Knoten im Bearbeitungsmodus ist, können Sie auf die orangefarbene „Tag“-Schaltfläche klicken. Es erscheint dann ein Textfeld, in dem du entweder eine vorhandene Tag-Bezeichnung eingeben oder ein neues Tag erstellen kannst.
+Alle Knotentypen unterstützen das Hinzufügen von Tags. Um ein Tag hinzuzufügen, klicken Sie zunächst auf das Bearbeitungssymbol oben rechts am Knoten. Sobald der Knoten im Bearbeitungsmodus ist, können Sie auf die orangefarbene „Tag“-Schaltfläche klicken. Es erscheint dann ein Textfeld, in dem Sie entweder eine vorhandene Tag-Bezeichnung eingeben oder ein neues Tag erstellen können.
 
 <img width="400" alt="Bildschirm­foto 2023-02-24 um 13 50 08" src="https://user-images.githubusercontent.com/6544636/221183040-73dcafdc-e82c-4bba-818b-6582b7f0611a.png"> 
 <img width="695" alt="Bildschirm­foto 2023-02-24 um 13 54 18" src="https://user-images.githubusercontent.com/6544636/221183799-c92fb836-7915-46a7-8ed0-7582eab548bf.png">
 
-Um ein Tag zu entfernen, muss der Knoten ebenfalls im Bearbeitungsmodus sein. Rechts neben jedem Tag erscheint dann ein „x“-Symbol, mit dem du das Tag löschen kannst.
+Um ein Tag zu entfernen, muss der Knoten ebenfalls im Bearbeitungsmodus sein. Rechts neben jedem Tag erscheint dann ein „x“-Symbol, mit dem Sie das Tag löschen können.
 
 <img width="453" alt="Bildschirm­foto 2023-02-24 um 13 52 02" src="https://user-images.githubusercontent.com/6544636/221183393-0a13a172-88bc-417e-9d98-141200b75c82.png">
 
 ### Nach Tags filtern
-Falls du nur an einem bestimmten Bereich des Graphen arbeiten möchtest, kannst du Knoten nach Tags filtern. Dazu navigiere zum „Tags“-Tab im Suchpanel.
+Falls Sie nur an einem bestimmten Bereich des Graphen arbeiten möchten, können Sie Knoten nach Tags filtern. Dazu navigieren Sie zum „Tags“-Tab im Suchpanel.
 
-Hier wird eine Liste aller Tags im Graphen angezeigt. Du kannst die Sichtbarkeit einzelner Tags oder aller Tags gleichzeitig umschalten, indem du auf das Augensymbol neben einem Tag klickst.
+Hier wird eine Liste aller Tags im Graphen angezeigt. Sie können die Sichtbarkeit einzelner Tags oder aller Tags gleichzeitig umschalten, indem Sie auf das Augensymbol neben einem Tag klicken.
 
 <img width="403" alt="Bildschirm­foto 2023-02-24 um 14 03 05" src="https://user-images.githubusercontent.com/6544636/221185421-a68b5791-aba1-487b-bff6-2eba5e43ba6b.png">
 
@@ -50,17 +50,17 @@ Für Tags, die aktuell ausgeblendet sind, erscheint ein durchgestrichenes Augens
 
 <img width="398" alt="Bildschirm­foto 2023-02-24 um 14 04 16" src="https://user-images.githubusercontent.com/6544636/221185641-e76c3f16-c14b-48d7-be03-433237f73be6.png">
 
-Falls du das Tag-Übersichtsfenster schließt, während Tags noch ausgeblendet sind, erhältst du eine Warnung. Falls dies beabsichtigt war, kannst du die Meldung ignorieren. Andernfalls kannst du mit einem Klick auf die Schaltfläche unten alle Tags wieder anzeigen lassen.
+Falls Sie das Tag-Übersichtsfenster schließen, während Tags noch ausgeblendet sind, erhalten Sie eine Warnung. Falls dies beabsichtigt war, können Sie die Meldung ignorieren. Andernfalls können Sie mit einem Klick auf die Schaltfläche unten alle Tags wieder anzeigen lassen.
 
 <img width="475" alt="Bildschirm­foto 2023-02-24 um 14 05 24" src="https://user-images.githubusercontent.com/6544636/221185864-5a856bbd-2e21-4d14-8809-f05809013444.png">
 
 ### Tags löschen
-Falls du ein Tag nicht mehr benötigst, kannst du es im „Tags“-Tab des Suchpanels vollständig aus dem Graphen entfernen. Klicke dazu auf das Mülleimer-Symbol neben einem Tag. Dadurch wird es von allen Knoten im Graphen entfernt und aus der Datenbank gelöscht.
+Falls Sie ein Tag nicht mehr benötigen, können Sie es im „Tags“-Tab des Suchpanels vollständig aus dem Graphen entfernen. Klicken Sie dazu auf das Mülleimer-Symbol neben einem Tag. Dadurch wird es von allen Knoten im Graphen entfernt und aus der Datenbank gelöscht.
 
 <img width="394" alt="Bildschirm­foto 2023-02-24 um 14 07 21" src="https://user-images.githubusercontent.com/6544636/221186218-2d35b695-9a7f-430c-b36b-954d09c2905b.png">
 
 ## Link-Ansicht
 
-Da Links oft häufiger aktualisiert werden müssen als andere Daten, gibt es die Möglichkeit, alle Links im „Links“-Tab des Suchpanels anzuzeigen. Hier werden die Links alphabetisch nach ihrem Titel geordnet. Ähnlich wie im Such-Tab kannst du durch Klicken auf einen Eintrag direkt zum entsprechenden Knoten im Graphen springen.
+Da Links oft häufiger aktualisiert werden müssen als andere Daten, gibt es die Möglichkeit, alle Links im „Links“-Tab des Suchpanels anzuzeigen. Hier werden die Links alphabetisch nach ihrem Titel geordnet. Ähnlich wie im Such-Tab können Sie durch Klicken auf einen Eintrag direkt zum entsprechenden Knoten im Graphen springen.
 
 <img width="1000" alt="Bildschirm­foto 2023-02-24 um 14 19 59" src="https://user-images.githubusercontent.com/6544636/221188612-69878a5e-097c-4b81-9fa7-ad29928cdd6b.png">
