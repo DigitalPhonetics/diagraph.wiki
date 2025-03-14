@@ -9,7 +9,7 @@ Beide Optionen sind unten rot markiert dargestellt.
 
 Der größte Teil des Debug-Panels wird vom Chat-Fenster eingenommen. Hier können Sie Ihr Dialogsystem dynamisch testen, während Sie den Dialogbaum aktualisieren. Dies kann nützlich sein, um sicherzustellen, dass die von Ihnen definierten Benutzerantworten den erwarteten Eingaben entsprechen oder um zu überprüfen, ob alle hinzugefügten logischen Bedingungen korrekt verbunden sind.
 
-Nach Änderungen lädt das Dialogfenster den aktualisierten Graphen automatisch und nutzt die neuen Änderungen ab dem nächsten Knoten.
+Nach Änderungen lädt das Dialogfenster den aktualisierten Graphen automatisch und nutzt die neuen Änderungen direkt ab dem nächsten Knoten.
 
 Um den Überblick über Ihre Position im Graphen zu behalten, zoomt die Ansicht im Arbeitsbereich automatisch zu dem gerade aktiven Knoten. So können Sie leicht überprüfen, ob die rechte Seite (Graph) mit dem übereinstimmt, was Sie auf der linken Seite (Chat-Fenster) sehen.
 
