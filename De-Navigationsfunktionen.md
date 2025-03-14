@@ -2,35 +2,35 @@
 
 Zusätzlich zur Mini-Map gibt es mehrere weitere Funktionen, die helfen, den Überblick über den Graphen zu behalten und das Verwalten/Aktualisieren großer Graphen zu erleichtern. Die meisten dieser Funktionen befinden sich im Suchpanel.
 
-Um es zu öffnen, kannst du auf das Lupensymbol in der Menüleiste klicken.
+Um es zu öffnen, können Sie auf das Lupensymbol in der Menüleiste klicken.
 
 <img width="462" alt="Bildschirm­foto 2023-02-24 um 13 25 43" src="https://user-images.githubusercontent.com/6544636/221178565-e4700436-e741-40b8-be9c-f1adf6949ceb.png">
 
 ## Suche
 
-Der erste Tab im Suchpanel ist das Suchmenü. Hier kannst du beliebigen Text in die Suchleiste eingeben, und eine Liste der Knoten mit übereinstimmendem Text wird angezeigt.
+Der erste Tab im Suchpanel ist das Suchmenü. Hier können Sie beliebigen Text in die Suchleiste eingeben, und eine Liste der Knoten mit übereinstimmendem Text wird angezeigt.
 
 <img width="410" alt="Bildschirm­foto 2023-02-24 um 13 36 24" src="https://user-images.githubusercontent.com/6544636/221180542-a66cb716-b22c-425b-847d-ef2d05ce04af.png">
 
-Die Suchfunktion verwendet unscharfe Übereinstimmung („Fuzzy Matching“), sodass die Knoten nach Relevanz geordnet angezeigt werden – beginnend mit denen, die am genauesten übereinstimmen.
+Die Suchfunktion verwendet sogenannte „Fuzzy Matching“, sodass die Knoten nach Relevanz geordnet angezeigt werden – beginnend mit denen, die am genauesten übereinstimmen.
 
 **Hinweis:** Derzeit durchsucht die Suche nur die Systemausgabe jedes Knotens. Erwartete Antworten oder logische Bedingungen werden nicht berücksichtigt.
 
-Sobald du den gesuchten Knoten gefunden hast, kannst du auf das Suchergebnis klicken, um direkt zu diesem Knoten zu springen.
+Sobald Sie den gesuchten Knoten gefunden haben, können Sie auf das Suchergebnis klicken, um direkt zu diesem Knoten zu springen.
 
 <img width="1000" alt="Bildschirm­foto 2023-02-24 um 13 40 01" src="https://user-images.githubusercontent.com/6544636/221181202-ed731ade-c015-4c23-ba18-f26abcd729b7.png">
 
-Solange das Suchfenster geöffnet bleibt, kannst du beliebig zwischen den Suchergebnissen springen.
+Solange das Suchfenster geöffnet bleibt, können Sie beliebig zwischen den Suchergebnissen springen.
 
 ## Tags
 
-Mit Tags kannst du verschiedene Bereiche deines Graphen kennzeichnen. Dies kann sowohl eine visuelle Orientierung bieten als auch ermöglichen, Knoten herauszufiltern, die für den aktuellen Arbeitskontext nicht relevant sind.
+Mit Tags können Sie verschiedene Bereiche Ihres Graphen kennzeichnen. Dies kann sowohl eine visuelle Orientierung bieten als auch ermöglichen, Knoten herauszufiltern, die für den aktuellen Arbeitskontext nicht relevant sind.
 
 <img width="1313" alt="Bildschirm­foto 2023-02-24 um 13 47 54" src="https://user-images.githubusercontent.com/6544636/221182633-25d7ec56-d91f-4974-ace6-1856a7c13397.png">
 
 ### Tags hinzufügen/entfernen
 
-Alle Knotentypen unterstützen das Hinzufügen von Tags. Um ein Tag hinzuzufügen, klicke zunächst auf das Bearbeitungssymbol oben rechts am Knoten. Sobald der Knoten im Bearbeitungsmodus ist, kannst du auf die orangefarbene „Tag“-Schaltfläche klicken. Es erscheint dann ein Textfeld, in dem du entweder eine vorhandene Tag-Bezeichnung eingeben oder ein neues Tag erstellen kannst.
+Alle Knotentypen unterstützen das Hinzufügen von Tags. Um ein Tag hinzuzufügen, klicken Sie zunächst auf das Bearbeitungssymbol oben rechts am Knoten. Sobald der Knoten im Bearbeitungsmodus ist, können Sie auf die orangefarbene „Tag“-Schaltfläche klicken. Es erscheint dann ein Textfeld, in dem du entweder eine vorhandene Tag-Bezeichnung eingeben oder ein neues Tag erstellen kannst.
 
 <img width="400" alt="Bildschirm­foto 2023-02-24 um 13 50 08" src="https://user-images.githubusercontent.com/6544636/221183040-73dcafdc-e82c-4bba-818b-6582b7f0611a.png"> 
 <img width="695" alt="Bildschirm­foto 2023-02-24 um 13 54 18" src="https://user-images.githubusercontent.com/6544636/221183799-c92fb836-7915-46a7-8ed0-7582eab548bf.png">
