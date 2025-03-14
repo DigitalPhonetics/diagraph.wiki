@@ -13,7 +13,7 @@ Es gibt fünf Arten von Knoten, die zum Erstellen von Dialogbäumen verwendet we
 Dialogknoten sind die grundlegenden Bausteine des Dialogbaums und ermöglichen verzweigte Dialogverläufe.
 Diese Knoten erlauben es, eine Systemäußerung zu definieren (eine Art von Information oder Frage, die dem Nutzer präsentiert wird) und eine begrenzte Anzahl an möglichen Antwortprototypen des Nutzers zu hinterlegen (eine Liste der verschiedenen Antworten, die ein Nutzer auf diesen Knoten geben könnte).
 
-Jede von Ihnen definierte Nutzerantwort wird zur Laufzeit mit der tatsächlichen Eingabe des Nutzers abgeglichen, um die passendste Antwort zu bestimmen und damit festzulegen, zu welchem Knoten im Diagramm als Nächstes gesprungen wird.
+Jede von diesen Antwortprototypen wird zur Laufzeit mit der tatsächlichen Eingabe des Nutzers abgeglichen, um die passendste Antwort zu bestimmen und damit festzulegen, zu welchem Knoten im Diagramm als Nächstes gesprungen wird.
 
 Falls die Intent-Erkennung fehlschlägt, kannst du Synonyme für eine Nutzerantwort hinzufügen, indem Sie eine weitere mögliche Antwort mit anderem Text definierst und sie mit demselben Folgeknoten verbinden.
 
