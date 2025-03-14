@@ -1,8 +1,8 @@
 # Dialoggraphen Verwalten
 
-Die Seite zur Verwaltung von Dialoggraphen ist die Standardseite des Designer-Tools und die erste Seite, die du nach dem Einloggen siehst.
+Die Seite zur Verwaltung von Dialoggraphen ist die Standardseite des Designer-Tools und die erste Seite, die Sie nach dem Einloggen siehst.
 
-Sobald du ein Konto hast, kannst du bis zu 10 Dialoggraphen erstellen und sie in der Verwaltungsansicht verwalten. Jeder Graph kann individuell benannt, bearbeitet oder gelöscht werden.
+Sobald Sie ein Konto haben, können Sie bis zu 10 Dialoggraphen erstellen und sie in der Verwaltungsansicht verwalten. Jeder Graph kann individuell benannt, bearbeitet oder gelöscht werden.
 
 <img width="1383" alt="Bildschirm­foto 2023-02-23 um 12 11 19" src="https://user-images.githubusercontent.com/6544636/220890287-1a979dcf-abef-4833-a351-f902d6099cbe.png">
 
