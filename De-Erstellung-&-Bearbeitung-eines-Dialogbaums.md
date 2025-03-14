@@ -16,7 +16,7 @@ Alternativ können Sie mit der linken Maustaste auf eine leere Stelle des Bildsc
 
 ## Systemausgabe hinzufügen
 
-Um anzugeben, was das System an einem bestimmten Knoten ausgeben soll, doppelklicken Sie auf den Text „Neue Systemnachricht hinzufügen...“. Alle Knoten, die Systemtext ausgeben (Dialogknoten, Informationsknoten und Variablenknoten), beginnen standardmäßig mit diesem Systemtext.
+Um anzugeben, was für Inhalte das System an einem bestimmten Knoten ausgeben soll, doppelklicken Sie auf den Text „Neue Systemnachricht hinzufügen...“. Alle Knoten, die Systemtext ausgeben (Dialogknoten, Informationsknoten und Variablenknoten), beginnen standardmäßig mit diesem Systemtext.
 
 <img width="807" alt="Bildschirm­foto 2023-02-23 um 17 42 12" src="https://user-images.githubusercontent.com/6544636/220973368-796fea82-0e2e-4c9a-ac38-a4d1b7d96c30.png">
 
