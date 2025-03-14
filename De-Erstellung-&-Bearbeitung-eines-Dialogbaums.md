@@ -53,11 +53,9 @@ Wenn Sie sich im Bearbeitungsmodus befinden, können Benutzerantworten auf die g
 
 <img width="368" alt="Bildschirm­foto 2023-02-23 um 18 23 10" src="https://user-images.githubusercontent.com/6544636/220982746-163b8503-2c64-4402-b4bb-37cbcbe3f427.png">
 
-Dadurch wird ein Textfeld geöffnet, in dem Sie ein Beispiel für eine mögliche Benutzerantwort eingeben können.
+Dadurch wird ein Textfeld geöffnet, in dem Sie eine mögliche Benutzerantwort eingeben können.
 
 <img width="634" alt="Bildschirm­foto 2023-02-23 um 18 24 10" src="https://user-images.githubusercontent.com/6544636/220982986-c79eb4ff-bd1f-409b-9dd3-a1b1e5208160.png">
-
-Da diese möglichen Antworten nicht angezeigt werden, müssen Sie sich keine Gedanken über deren Formatierung machen.
 
 **Hinweis:** Benutzerantworten können nur bearbeitet werden, wenn sich ein Knoten im Bearbeitungsmodus befindet. Andernfalls führt ein Klick auf eine Benutzerantwort dazu, dass die Ansicht zum verbundenen Knoten springt. Dies kann hilfreich sein, wenn Sie sich nicht sicher sind, welcher Knoten der Folgeknoten ist.
 
