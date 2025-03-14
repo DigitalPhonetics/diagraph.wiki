@@ -36,7 +36,7 @@ Sie ähneln Dialogknoten darin, dass sie eine Systemäußerung definieren und ei
 Im Gegensatz zu Dialogknoten legen Sie hier jedoch keine direkte Antwortmöglichkeiten fest.
 Stattdessen geben Sie lediglich den Typ der erwarteten Antwort an, z. B. Zahl, Text oder Ja/Nein, und den Namen der Variablen, die die Antwort speichern soll.
 
-Die gespeicherte Variable kann dann entweder zur Befüllung einer Vorlage (siehe [hier](https://github.com/DigitalPhonetics/diagraph/wiki/De-Template-Sprache) für Details zur Vorlagensprache) oder für komplexere logische Steuerungen verwendet werden.
+Die gespeicherte Variable kann dann entweder zur Befüllung einer Vorlage (siehe [hier](https://github.com/DigitalPhonetics/diagraph/wiki/De-Template%E2%80%90Sprache) für Details zur Vorlagensprache) oder für komplexere logische Steuerungen verwendet werden.
 
 Ähnlich wie Informationsknoten können Variablenknoten nur mit einem einzigen Folgeknoten verbunden werden, aber die gespeicherten Werte können jederzeit später im Dialogverlauf verwendet werden.
 
