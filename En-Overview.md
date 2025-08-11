@@ -1,7 +1,9 @@
 # Topics
-
 * [Managing Graphs](https://github.com/DigitalPhonetics/diagraph/wiki/En-Managing-and-Distributing-Dialog-Graphs)
+  * Landing Page
   * How to create new graphs or rename, edit, or delete existing dialog systems
+  * Assigning a contact person to a graph
+  * Uploading tables to a graph
   * Where to find the sharable link to distribute or embed one of your dialog systems
 * [Workspace Overview](https://github.com/DigitalPhonetics/diagraph/wiki/En-Workspace-Overview)
   * What tools are available
