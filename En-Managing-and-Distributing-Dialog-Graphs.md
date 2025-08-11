@@ -62,5 +62,6 @@ Finally, the last option in the `Edit Graph` dropdown list, lets you control som
 Additionally, each graph generates a sharable link (available through the button "Test") to the dialog system, which can be distributed or embedded so others can interact with your dialog systems.
 
 The sharable chat view can be seen below:
-<img width="1391" alt="PNG-Bild" src="https://github.com/user-attachments/assets/fe6efcca-693c-4ce3-bc08-520fcc318b03" />
+
+<img width="850" alt="Chatfenster-Bild" src="https://github.com/user-attachments/assets/fe6efcca-693c-4ce3-bc08-520fcc318b03" />
 
