@@ -1,3 +1,10 @@
+# Landing Page
+
+<img width="1285" height="647" alt="Bildschirmfoto 2025-08-11 um 14 30 25" src="https://github.com/user-attachments/assets/40677c5e-eea5-4f9b-8465-4e937f9dc24e" />
+
+On the landing page, you have the option to edit graphs (top box) or to manage users (bottom box)
+
+
 # Dialog Graph Management Page
 
 The dialog graph management page is the default page of the designer tool and the first page you'll see on log-in
