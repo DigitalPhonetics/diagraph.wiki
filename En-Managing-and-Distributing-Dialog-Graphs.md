@@ -7,7 +7,7 @@ On the landing page, you have the option to edit graphs (top box) or to manage u
 
 # Dialog Graph Management Page
 
-The dialog graph management page is the default page of the designer tool and the first page you'll see on log-in
+The dialog graph management page is the main page of the designer tool.
 
 Once you have an account, you can create up to 10 dialog graphs, using the graph management view. Each graph can be named, edited, or deleted individually. 
 
@@ -30,7 +30,7 @@ Under the `Edit` button, you have the option to add a contact person to the grap
 
 <img width="524" alt="Bildschirmfoto 2025-08-11 um 15 20 34" src="https://github.com/user-attachments/assets/b8a06829-c003-4dda-bee7-24bbcefea1ec" />
 
-## Changing the Graph 
+## Changing the Graph Name
 
 You can also change the graph name, by clicking on the option `Change Graph Name` from the `Edit Graph` dropdown menu. This will open up a pop-up window where you can enter the new display name for the graph.
 
@@ -38,7 +38,7 @@ You can also change the graph name, by clicking on the option `Change Graph Name
 
 ## Uploading Tables to a Graph
 
-If you want to use variables in the graph, linked to tables, you can add and manage tables using the `Manage Tables` option from the `Edit Graph` dropdown menu. Clicking on this option will open a new page. Here you can select the .csv file you wish to upload.
+If you want to use variables in the graph, linked to tables, you can add and manage tables using the `Manage Tables` option from the `Edit Graph` dropdown menu. Clicking on this option will open a new page. Here you can select the `.csv` file you wish to upload.
 
 <img width="1135" alt="Bildschirmfoto 2025-08-11 um 15 22 43" src="https://github.com/user-attachments/assets/2e6647f2-f00a-417d-a4cf-a6d1032f63ab" />
 
