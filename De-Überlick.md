@@ -1,6 +1,9 @@
 # Themen
 * [Graphen Verwalten](https://github.com/DigitalPhonetics/diagraph/wiki/De-Graphen-Verwalten)
+  * Startseite
   * Wie man neue Graphen erstellt oder bestehende Dialogsysteme umbenennt, bearbeitet oder löscht
+  * Kontaktpersonen zu einem Graph hinzufügen
+  * Tabellen zu einem Graph hinzufügen 
   * Wo man den teilbaren Link findet, um ein Dialogsystem zu verbreiten oder einzubetten
 * [Übersicht über den Arbeitsbereich](https://github.com/DigitalPhonetics/diagraph/wiki/De-Übersicht-über-den-Arbeitsbereich)
   * Welche Werkzeuge verfügbar sind
