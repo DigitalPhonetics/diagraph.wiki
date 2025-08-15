@@ -38,7 +38,8 @@ You can also change the graph name, by clicking on the option `Change Graph Name
 
 ## Uploading Tables to a Graph
 
-If you want to use variables in the graph, linked to tables, you can add and manage tables using the `Manage Tables` option from the `Edit Graph` dropdown menu. Clicking on this option will open a new page. Here you can select the `.csv` file you wish to upload.
+To reduce the number of nodes needed, you can use variables in the graph linked to external tables.
+You can add and manage tables using the `Manage Tables` option from the `Edit Graph` dropdown menu. Clicking on this option will open a new page. Here you can select the `.csv` file you wish to upload.
 
 <img width="1135" alt="Bildschirmfoto 2025-08-11 um 15 22 43" src="https://github.com/user-attachments/assets/2e6647f2-f00a-417d-a4cf-a6d1032f63ab" />
 
