@@ -10,7 +10,8 @@ Um es zu öffnen, können Sie auf das Lupensymbol in der Menüleiste klicken.
 
 Der erste Tab im Suchpanel ist das Suchmenü. Hier können Sie beliebigen Text in die Suchleiste eingeben, und eine Liste der Knoten mit übereinstimmendem Text wird angezeigt.
 
-<img width="410" alt="Bildschirm­foto 2023-02-24 um 13 36 24" src="https://user-images.githubusercontent.com/6544636/221180542-a66cb716-b22c-425b-847d-ef2d05ce04af.png">
+<img width="403" alt="Bildschirmfoto 2025-08-15 um 14 55 12" src="https://github.com/user-attachments/assets/94196e68-ad27-4ef8-949f-75c29b6d3559" />
+
 
 Die Suchfunktion verwendet sogenannte „Fuzzy Matching“, um auch ähnliche Ergebnisse zu zeigen, sodass die Knoten nach Relevanz geordnet angezeigt werden – beginnend mit denen, die am genauesten übereinstimmen.
 
@@ -18,7 +19,8 @@ Die Suchfunktion verwendet sogenannte „Fuzzy Matching“, um auch ähnliche Er
 
 Sobald Sie den gesuchten Knoten gefunden haben, können Sie auf das Suchergebnis klicken, um direkt zu diesem Knoten zu springen.
 
-<img width="1000" alt="Bildschirm­foto 2023-02-24 um 13 40 01" src="https://user-images.githubusercontent.com/6544636/221181202-ed731ade-c015-4c23-ba18-f26abcd729b7.png">
+<img width="1000" alt="Bildschirmfoto 2025-08-15 um 14 56 22" src="https://github.com/user-attachments/assets/59da4684-ca40-429b-adb3-4ad2dc23b7ae" />
+
 
 Solange das Suchfenster geöffnet bleibt, können Sie beliebig zwischen den Suchergebnissen springen.
 
@@ -44,11 +46,13 @@ Falls Sie nur an einem bestimmten Bereich des Graphen arbeiten möchten, können
 
 Hier wird eine Liste aller Tags im Graphen angezeigt. Sie können die Sichtbarkeit einzelner Tags oder aller Tags gleichzeitig umschalten, indem Sie auf das Augensymbol neben einem Tag klicken.
 
-<img width="403" alt="Bildschirm­foto 2023-02-24 um 14 03 05" src="https://user-images.githubusercontent.com/6544636/221185421-a68b5791-aba1-487b-bff6-2eba5e43ba6b.png">
+<img width="403" alt="Bildschirmfoto 2025-08-15 um 14 57 24" src="https://github.com/user-attachments/assets/298cd91c-b0ea-4082-9a73-19df202c596c" />
+
 
 Für Tags, die aktuell ausgeblendet sind, erscheint ein durchgestrichenes Augensymbol.
 
-<img width="398" alt="Bildschirm­foto 2023-02-24 um 14 04 16" src="https://user-images.githubusercontent.com/6544636/221185641-e76c3f16-c14b-48d7-be03-433237f73be6.png">
+<img width="398" alt="Bildschirmfoto 2025-08-15 um 14 57 58" src="https://github.com/user-attachments/assets/c158bc64-3e9a-4aa5-ba17-da9a2f6a5183" />
+
 
 Falls Sie das Tag-Übersichtsfenster schließen, während Tags noch ausgeblendet sind, erhalten Sie eine Warnung. Falls dies beabsichtigt war, können Sie die Meldung ignorieren. Andernfalls können Sie mit einem Klick auf die Schaltfläche unten alle Tags wieder anzeigen lassen.
 
@@ -57,7 +61,8 @@ Falls Sie das Tag-Übersichtsfenster schließen, während Tags noch ausgeblendet
 ### Tags löschen
 Falls Sie ein Tag nicht mehr benötigen, können Sie es im „Tags“-Tab des Suchpanels vollständig aus dem Graphen entfernen. Klicken Sie dazu auf das Mülleimer-Symbol neben einem Tag. Dadurch wird es von allen Knoten im Graphen entfernt und aus der Datenbank gelöscht.
 
-<img width="394" alt="Bildschirm­foto 2023-02-24 um 14 07 21" src="https://user-images.githubusercontent.com/6544636/221186218-2d35b695-9a7f-430c-b36b-954d09c2905b.png">
+<img width="402" alt="Bildschirmfoto 2025-08-15 um 14 59 54" src="https://github.com/user-attachments/assets/f8ff48f9-abe4-4cef-a03a-a978da26467b" />
+
 
 ## Link-Ansicht
 
