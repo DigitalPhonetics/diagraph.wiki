@@ -1,5 +1,5 @@
 # Themen
-* [Nutzer Verwalten](https://github.com/DigitalPhonetics/diagraph/wiki/Nutzer-Verwalten)
+* [Nutzer Verwalten](https://github.com/DigitalPhonetics/diagraph/wiki/De-Nutzer-Verwalten)
   * Neue Nutzer zu Ihrer Gruppe hinzufügen
 * [Graphen Verwalten](https://github.com/DigitalPhonetics/diagraph/wiki/De-Graphen-Verwalten)
   * Startseite
