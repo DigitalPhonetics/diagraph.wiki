@@ -37,7 +37,7 @@ Sie können den Diagrammnamen ändern, indem Sie in der Dropdown-Liste `Bearbeit
 ## Tabellen in einen Dialoggraph Hochladen
 
 Um die Anzahl der benötigten Knoten für ähnliche Fragen zu reduzieren, können Sie eine Tabelle hochladen, in der alle möglichen Nutzereingaben in einer Spalte stehen und die entsprechenden Ausgaben in einer zweiten Spalte.
-Diese können dann durch die (Template-Sprache)[https://github.com/DigitalPhonetics/diagraph/wiki/De-Template%E2%80%90Sprache/_edit] mit Variablen im Dialoggraph verbunden werden.
+Diese können dann durch die [Template-Sprache](https://github.com/DigitalPhonetics/diagraph/wiki/De-Template%E2%80%90Sprache/_edit) mit Variablen im Dialoggraph verbunden werden.
 
 Tabellen können Sie über die Option `Datentabellen` verwalten im Dropdown-Menü `Bearbeiten` hinzufügen und verwalten. Durch Anklicken dieser Option öffnet sich eine neue Seite, auf der Sie die gewünschte `.csv`-Datei zum Hochladen auswählen können.
 
