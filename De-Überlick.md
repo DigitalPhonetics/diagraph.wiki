@@ -1,4 +1,6 @@
 # Themen
+* [Nutzer Verwalten](https://github.com/DigitalPhonetics/diagraph/wiki/Nutzer-Verwalten)
+  * Neue Nutzer zu Ihrer Gruppe hinzufügen
 * [Graphen Verwalten](https://github.com/DigitalPhonetics/diagraph/wiki/De-Graphen-Verwalten)
   * Startseite
   * Wie man neue Graphen erstellt oder bestehende Dialogsysteme umbenennt, bearbeitet oder löscht
