@@ -1,12 +1,3 @@
-# Tabellen hochladen
-
-Um die Anzahl der benötigten Knoten für ähnliche Fragen zu reduzieren, können Sie eine Tabelle hochladen, in der alle möglichen Nutzereingaben in einer Spalte stehen und die entsprechenden Ausgaben in einer zweiten Spalte.
-Dazu öffnen Sie das Suchfeld und navigierst zum Tab „Tabellen“. Hier können Sie eine Tabelle im .csv-Format hochladen.
-
-<img width="392" alt="Bildschirmfoto 2023-02-24 um 14 07 48" src="https://user-images.githubusercontent.com/6544636/221186304-7fed6da3-416f-4d45-88e8-993b0a62d83d.png">
-
-Diese Werte können dann mit der Vorlagen-Sprache abgerufen werden, die im folgenden Abschnitt erklärt wird.
-
 # Template-Sprache
 
 Alles, was zwischen `{{` und `}}` steht, wird als Ausdruck interpretiert und ausgewertet. Das Ergebnis dieses Ausdrucks wird dem Nutzer ausgegeben.
