@@ -8,7 +8,7 @@ To find them, you can click on the magnifying glass logo in the menu bar.
 ## Search
 The first tab in the search panel is the search menu. Here you can enter any text you want in the search bar and a list of matching nodes with matching text will be displayed.
 
-<img width="410" alt="Bildschirm­foto 2023-02-24 um 13 36 24" src="https://user-images.githubusercontent.com/6544636/221180542-a66cb716-b22c-425b-847d-ef2d05ce04af.png">
+<img width="403" alt="Bildschirmfoto 2025-08-15 um 14 55 12" src="https://github.com/user-attachments/assets/94196e68-ad27-4ef8-949f-75c29b6d3559" />
 
 The search function uses fuzzy matching, so it will display nodes in order of relevance, starting with those with text that matches most closely.
 
@@ -16,7 +16,7 @@ The search function uses fuzzy matching, so it will display nodes in order of re
 
 Once you think you have found the node you are looking for, you can click on the search result to jump to that node.
 
-<img width="1000" alt="Bildschirm­foto 2023-02-24 um 13 40 01" src="https://user-images.githubusercontent.com/6544636/221181202-ed731ade-c015-4c23-ba18-f26abcd729b7.png">
+<img width="1000" alt="Bildschirmfoto 2025-08-15 um 14 56 22" src="https://github.com/user-attachments/assets/59da4684-ca40-429b-adb3-4ad2dc23b7ae" />
 
 
 As long as you leave the search window open, you can jump between as many results as you like.
@@ -44,11 +44,11 @@ If you only want to work on part of the graph at a time, you can do this by filt
 
 Here you will see a list of all of the tags in your graph. You can then toggle the visibility of specific tags or all tags in the graph together by clicking on the eye symbol next to a tag.
 
-<img width="403" alt="Bildschirm­foto 2023-02-24 um 14 03 05" src="https://user-images.githubusercontent.com/6544636/221185421-a68b5791-aba1-487b-bff6-2eba5e43ba6b.png">
+<img width="403" alt="Bildschirmfoto 2025-08-15 um 14 57 24" src="https://github.com/user-attachments/assets/298cd91c-b0ea-4082-9a73-19df202c596c" />
 
 For tags which are currently not being shown, there will be a strike through the eye symbol next to them.
 
-<img width="398" alt="Bildschirm­foto 2023-02-24 um 14 04 16" src="https://user-images.githubusercontent.com/6544636/221185641-e76c3f16-c14b-48d7-be03-433237f73be6.png">
+<img width="398" alt="Bildschirmfoto 2025-08-15 um 14 57 58" src="https://github.com/user-attachments/assets/c158bc64-3e9a-4aa5-ba17-da9a2f6a5183" />
 
 If you close the tag overview while tags are still hidden, you will receive a warning, if it was intentional, you can ignore it, but if not, you can click on the button at the bottom to show all tags again.
 
@@ -58,7 +58,7 @@ If you close the tag overview while tags are still hidden, you will receive a wa
 
 If you no longer wish to include a tag in the graph, you can also delete it from the "Tags" tab in the search panel. Simply click on the trashcan symbol next to a tag and it will be removed from all nodes in the graph and deleted out of the database.
 
-<img width="394" alt="Bildschirm­foto 2023-02-24 um 14 07 21" src="https://user-images.githubusercontent.com/6544636/221186218-2d35b695-9a7f-430c-b36b-954d09c2905b.png">
+<img width="402" alt="Bildschirmfoto 2025-08-15 um 14 59 54" src="https://github.com/user-attachments/assets/f8ff48f9-abe4-4cef-a03a-a978da26467b" />
 
 
 ## Link View
